@@ -6,7 +6,6 @@ import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
 import { H2 } from "@arshad/ui/components/prose/heading";
-import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -41,9 +40,7 @@ export const input = {
       <H2>API</H2>
       <PropsTable rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]} />
       <P>
-        Plus everything from <A href="https://base-ui.com/react/components/input">Base UI Input</A>,
-        including <InlineCode>value</InlineCode>, <InlineCode>defaultValue</InlineCode>,{" "}
-        <InlineCode>onValueChange</InlineCode>, and the native input attributes.
+        Plus everything from <A href="https://base-ui.com/react/components/input">Base UI Input</A>.
       </P>
     </>
   ),

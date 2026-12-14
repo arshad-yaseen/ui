@@ -35,9 +35,9 @@ export const dialog = {
 
       <H2>API</H2>
       <P>
-        <InlineCode>Dialog.Header</InlineCode>, <InlineCode>Dialog.Body</InlineCode>, and{" "}
-        <InlineCode>Dialog.Footer</InlineCode> lay out the popup. Every other part takes the props
-        of its <A href="https://base-ui.com/react/components/dialog">Base UI Dialog</A> counterpart.
+        Everything from <A href="https://base-ui.com/react/components/dialog">Base UI Dialog</A>,
+        plus <InlineCode>Dialog.Header</InlineCode>, <InlineCode>Dialog.Body</InlineCode>, and{" "}
+        <InlineCode>Dialog.Footer</InlineCode>.
       </P>
     </>
   ),

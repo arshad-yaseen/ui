@@ -9,7 +9,7 @@ export function Label({ className, ...props }: SelectLabelProps) {
       data-slot="select-label"
       className={cn(
         "cursor-default text-sm/6 font-medium text-foreground select-none",
-        "data-disabled:opacity-50",
+        "data-disabled:opacity-40",
         className,
       )}
       {...props}

@@ -71,7 +71,12 @@ Nested corners are concentric, bending around one shared center. Inner radius eq
 
 ## Edges
 
-Edges are rings and hairlines, not borders. Controls draw `ring ring-black/15` in light and `dark:ring-white/12` in dark, low opacity holds on any background. Structural lines use `border-hairline`, 0.5px on retina displays.
+Edges are rings and hairlines, not borders. A ring is a 1px shadow outside the box, so one low opacity holds on any background. Structural lines use `border-hairline`, 0.5px on retina displays.
+
+- **Raised surfaces draw a ring over a drop shadow.** Controls use `ring ring-black/8 shadow-sm` and `dark:ring-white/10`, popups `ring ring-black/10 shadow-lg` and `dark:ring-white/8`.
+- **Never draw the edge inside the surface.** A border or `inset-ring` misses the drop shadow and reads flat. Inset shadows are for hover tints and highlights.
+- **Stacked edges share one box and radius,** so the rings overlap exactly. In light their opacities add up, so the upper ring is lighter.
+- **Dark has no visible drop shadow.** A stacked surface paints its own base under its ring so the edge is even on every side, with a slightly stronger ring than the edge below.
 
 ## Color
 

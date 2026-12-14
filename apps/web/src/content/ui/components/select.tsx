@@ -76,19 +76,18 @@ export const select = {
 
       <H2>API</H2>
 
-      <H3>Select.Trigger</H3>
+      <H3>
+        <InlineCode>Select.Trigger</InlineCode>
+      </H3>
       <PropsTable rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]} />
 
-      <H3>Select.Positioner</H3>
+      <H3>
+        <InlineCode>Select.Positioner</InlineCode>
+      </H3>
       <PropsTable rows={[{ name: "sideOffset", type: "number", default: "4" }]} />
       <P>
         Plus everything from{" "}
-        <A href="https://base-ui.com/react/components/select">Base UI Select</A>, including{" "}
-        <InlineCode>items</InlineCode>, <InlineCode>value</InlineCode>,{" "}
-        <InlineCode>defaultValue</InlineCode>, and <InlineCode>onValueChange</InlineCode>. Each part
-        wraps the Base UI part of the same name, so <InlineCode>alignItemWithTrigger</InlineCode>,{" "}
-        <InlineCode>side</InlineCode>, and the other positioning props go on{" "}
-        <InlineCode>Select.Positioner</InlineCode>.
+        <A href="https://base-ui.com/react/components/select">Base UI Select</A>.
       </P>
     </>
   ),

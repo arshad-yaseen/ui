@@ -4,11 +4,12 @@ import { dialog } from "@/content/ui/components/dialog";
 import { input } from "@/content/ui/components/input";
 import { loaders } from "@/content/ui/components/loaders";
 import { select } from "@/content/ui/components/select";
+import { slider } from "@/content/ui/components/slider";
 import { textarea } from "@/content/ui/components/textarea";
 import type { Section } from "@/lib/content";
 
 export const components: Section = {
   slug: "components",
   title: "Components",
-  articles: [button, input, textarea, select, dialog, avatar, loaders],
+  articles: [button, input, textarea, select, slider, dialog, avatar, loaders],
 };
