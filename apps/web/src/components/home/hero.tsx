@@ -14,7 +14,7 @@ export function Hero() {
     >
       <h1
         className={cn(
-          "text-4xl/12 font-serif tracking-tight text-balance sm:text-5xl/16",
+          "font-serif text-4xl/12 font-medium tracking-tight text-balance sm:text-5xl/16",
           "[text-box:trim-both_cap_alphabetic]",
         )}
       >
