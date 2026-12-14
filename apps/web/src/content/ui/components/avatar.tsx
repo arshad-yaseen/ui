@@ -5,7 +5,7 @@ import { Group } from "@/content/ui/components/avatar/group";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
-import { H2 } from "@arshad/ui/components/prose/heading";
+import { H2, H3 } from "@arshad/ui/components/prose/heading";
 import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
@@ -39,10 +39,14 @@ export const avatar = {
       </Demo>
 
       <H2>API</H2>
+
+      <H3>
+        <InlineCode>Avatar.Root</InlineCode>
+      </H3>
       <PropsTable rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]} />
       <P>
-        <InlineCode>size</InlineCode> is set on <InlineCode>Avatar.Root</InlineCode>. Plus
-        everything from <A href="https://base-ui.com/react/components/avatar">Base UI Avatar</A>.
+        Plus everything from{" "}
+        <A href="https://base-ui.com/react/components/avatar">Base UI Avatar</A>.
       </P>
     </>
   ),

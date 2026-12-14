@@ -74,8 +74,7 @@ export const button = {
       />
       <P>
         Plus everything from{" "}
-        <A href="https://base-ui.com/react/components/button">Base UI Button</A>, including{" "}
-        <InlineCode>render</InlineCode> and <InlineCode>disabled</InlineCode>.
+        <A href="https://base-ui.com/react/components/button">Base UI Button</A>.
       </P>
     </>
   ),

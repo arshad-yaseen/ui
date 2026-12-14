@@ -40,9 +40,7 @@ export const textarea = {
       <H2>API</H2>
       <PropsTable rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]} />
       <P>
-        Plus the native <InlineCode>textarea</InlineCode> attributes, like{" "}
-        <InlineCode>rows</InlineCode>, <InlineCode>value</InlineCode>, and{" "}
-        <InlineCode>placeholder</InlineCode>.
+        Plus the native <InlineCode>textarea</InlineCode> attributes.
       </P>
     </>
   ),

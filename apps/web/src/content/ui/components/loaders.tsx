@@ -19,10 +19,7 @@ export const loaders = {
         <Basic />
       </Demo>
 
-      <P>
-        Every loader is one inline SVG with a single embedded keyframe and a per-dot delay map, no
-        shared stylesheet and no JavaScript runtime.
-      </P>
+      <P>Every loader is one inline SVG, no shared stylesheet and no JavaScript runtime.</P>
 
       <H2>Gallery</H2>
       <P>Thirty-four named patterns, each exported as its own component.</P>
@@ -32,8 +29,7 @@ export const loaders = {
 
       <H2>Color</H2>
       <P>
-        Pass any CSS color to <InlineCode>color</InlineCode>. It defaults to the current
-        theme&apos;s foreground, black on light, white on dark.
+        Pass any CSS color to <InlineCode>color</InlineCode>.
       </P>
       <Demo name="ui/components/loaders/color">
         <Color />
@@ -41,8 +37,7 @@ export const loaders = {
 
       <H2>Sizing</H2>
       <P>
-        Set <InlineCode>size</InlineCode> to scale a loader. Drop it down for an inline or
-        chat-sized loader, or push it up for emphasis. Every other example here uses the default.
+        Set <InlineCode>size</InlineCode> to scale a loader.
       </P>
       <Demo name="ui/components/loaders/sizes">
         <Sizes />
@@ -58,10 +53,7 @@ export const loaders = {
           { name: "aria-label", type: "string", default: '"Loading"' },
         ]}
       />
-      <P>
-        Plus every SVG attribute, including <InlineCode>className</InlineCode>,{" "}
-        <InlineCode>style</InlineCode>, and <InlineCode>ref</InlineCode>.
-      </P>
+      <P>Plus every SVG attribute.</P>
     </>
   ),
 } satisfies Article;
