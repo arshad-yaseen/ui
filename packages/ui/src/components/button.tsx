@@ -3,7 +3,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@arshad/ui/lib/cn";
 
 const OUTLINE_SURFACE =
-  "[--outline-bg:var(--color-background)] [--outline-ring:var(--color-black)]/8 dark:[--outline-ring:var(--color-white)]/10 data-disabled:[--outline-bg:var(--color-neutral-200)]/50 dark:data-disabled:[--outline-bg:var(--color-neutral-800)]/50";
+  "[--outline-bg:var(--color-background)] [--outline-ring:var(--color-black)]/8 dark:[--outline-ring:var(--color-white)]/10 data-disabled:[--outline-bg:var(--color-neutral-200)]/50 data-disabled:[--outline-ring:var(--color-black)]/12 dark:data-disabled:[--outline-bg:var(--color-neutral-800)]/50 dark:data-disabled:[--outline-ring:var(--color-white)]/16";
 
 const buttonRecipe = cva(
   [
@@ -11,7 +11,7 @@ const buttonRecipe = cva(
     "forced-colors:border",
     "cursor-pointer touch-manipulation",
     "focus:not-focus-visible:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-    "data-disabled:cursor-not-allowed data-disabled:opacity-50",
+    "data-disabled:cursor-not-allowed data-disabled:opacity-40",
     "transition-[background-color,box-shadow,color,scale] duration-200 motion-reduce:transition-none",
     "not-data-disabled:active:scale-97 motion-reduce:active:scale-100",
     "*:data-[slot=icon]:-mx-0.5 *:data-[slot=icon]:my-1 *:data-[slot=icon]:shrink-0 *:data-[slot=icon]:self-center",
