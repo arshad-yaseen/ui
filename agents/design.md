@@ -67,7 +67,7 @@ Within a group `1` to `4`, between groups `6` to `8`, between sections `10` and 
 
 ## Radius
 
-Nested corners are concentric, bending around one shared center. Inner radius equals outer radius minus the gap between the edges, outer equals inner plus that gap. A 5px item resting 3.5px inside a popup asks for an 8.5px popup corner. Derive these from the radius and spacing tokens rather than writing the number, so they stay correct when either token changes.
+Nested corners are concentric, bending around one shared center. Inner radius equals outer radius minus the gap between the edges, outer equals inner plus that gap. A 6px item resting 3.5px inside a popup asks for a 9.5px popup corner. Derive these from the radius and spacing tokens rather than writing the number, so they stay correct when either token changes.
 
 ## Edges
 
