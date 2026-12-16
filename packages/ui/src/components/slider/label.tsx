@@ -8,7 +8,7 @@ export function Label({ className, ...props }: SliderLabelProps) {
     <SliderPrimitive.Label
       data-slot="slider-label"
       className={cn(
-        "cursor-default text-sm/6 font-medium text-foreground select-none",
+        "cursor-default text-sm font-medium text-foreground select-none",
         "data-disabled:opacity-40",
         className,
       )}

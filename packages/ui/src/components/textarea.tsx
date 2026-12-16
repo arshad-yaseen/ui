@@ -1,3 +1,4 @@
+import { Field as FieldPrimitive } from "@base-ui/react/field";
 import { cva, type VariantProps } from "class-variance-authority";
 import type { ComponentProps } from "react";
 import { cn } from "@arshad/ui/lib/cn";
@@ -31,8 +32,33 @@ const textareaVariants = cva(
   },
 );
 
-export type TextareaProps = ComponentProps<"textarea"> & VariantProps<typeof textareaVariants>;
+export type TextareaProps = ComponentProps<"textarea"> &
+  Pick<FieldPrimitive.Control.Props, "onValueChange"> &
+  VariantProps<typeof textareaVariants>;
 
-export function Textarea({ size, className, ...props }: TextareaProps) {
-  return <textarea className={cn(textareaVariants({ size }), className)} {...props} />;
+export function Textarea({
+  id,
+  name,
+  value,
+  defaultValue,
+  onValueChange,
+  disabled,
+  autoFocus,
+  size,
+  className,
+  ...props
+}: TextareaProps) {
+  return (
+    <FieldPrimitive.Control
+      id={id}
+      name={name}
+      value={value}
+      defaultValue={defaultValue}
+      onValueChange={onValueChange}
+      disabled={disabled}
+      autoFocus={autoFocus}
+      className={cn(textareaVariants({ size }), className)}
+      render={<textarea {...props} />}
+    />
+  );
 }
