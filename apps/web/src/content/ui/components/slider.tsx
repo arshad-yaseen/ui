@@ -5,7 +5,6 @@ import { Rounded } from "@/content/ui/components/slider/rounded";
 import { Range } from "@/content/ui/components/slider/range";
 import { Steps } from "@/content/ui/components/slider/steps";
 import { Vertical } from "@/content/ui/components/slider/vertical";
-import { Controlled } from "@/content/ui/components/slider/controlled";
 import { Disabled } from "@/content/ui/components/slider/disabled";
 import { Invalid } from "@/content/ui/components/slider/invalid";
 import { Demo } from "@/components/book/demo";
@@ -53,11 +52,6 @@ export const slider = {
       <H2>Vertical</H2>
       <Demo name="ui/components/slider/vertical">
         <Vertical />
-      </Demo>
-
-      <H2>Controlled</H2>
-      <Demo name="ui/components/slider/controlled">
-        <Controlled />
       </Demo>
 
       <H2>Disabled</H2>

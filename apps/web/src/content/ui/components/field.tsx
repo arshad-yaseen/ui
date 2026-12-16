@@ -1,6 +1,5 @@
 import { Basic } from "@/content/ui/components/field/basic";
 import { Horizontal } from "@/content/ui/components/field/horizontal";
-import { Controls } from "@/content/ui/components/field/controls";
 import { Disabled } from "@/content/ui/components/field/disabled";
 import { Invalid } from "@/content/ui/components/field/invalid";
 import { Demo } from "@/components/book/demo";
@@ -24,11 +23,6 @@ export const field = {
       <H2>Horizontal</H2>
       <Demo name="ui/components/field/horizontal">
         <Horizontal />
-      </Demo>
-
-      <H2>Controls</H2>
-      <Demo name="ui/components/field/controls">
-        <Controls />
       </Demo>
 
       <H2>Disabled</H2>
