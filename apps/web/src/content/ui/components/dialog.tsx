@@ -1,4 +1,5 @@
 import { Basic } from "@/content/ui/components/dialog/basic";
+import { WithForm } from "@/content/ui/components/dialog/with-form";
 import { Scrollable } from "@/content/ui/components/dialog/scrollable";
 import { Nested } from "@/content/ui/components/dialog/nested";
 import { Demo } from "@/components/book/demo";
@@ -18,17 +19,17 @@ export const dialog = {
         <Basic />
       </Demo>
 
+      <H2>With form</H2>
+      <Demo name="ui/components/dialog/with-form">
+        <WithForm />
+      </Demo>
+
       <H2>Scrollable</H2>
-      <P>
-        Long content scrolls inside <InlineCode>Dialog.Body</InlineCode>, and a hairline marks each
-        edge it is cut off at.
-      </P>
       <Demo name="ui/components/dialog/scrollable">
         <Scrollable />
       </Demo>
 
       <H2>Nested</H2>
-      <P>Open a dialog from inside another.</P>
       <Demo name="ui/components/dialog/nested">
         <Nested />
       </Demo>

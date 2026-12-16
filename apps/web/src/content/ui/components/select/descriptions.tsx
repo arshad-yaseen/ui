@@ -1,33 +1,37 @@
+import { Field } from "@arshad/ui/components/field";
 import { Select } from "@arshad/ui/components/select";
 
-const plans = [
-  { label: "Hobby", value: "hobby", description: "For personal projects and experiments" },
-  { label: "Pro", value: "pro", description: "For small teams shipping to production" },
-  { label: "Enterprise", value: "enterprise", description: "For organizations with custom needs" },
+const roles = [
+  { label: "Viewer", value: "viewer", description: "Reads and comments" },
+  { label: "Editor", value: "editor", description: "Creates and edits projects" },
+  { label: "Admin", value: "admin", description: "Manages members and billing" },
 ];
 
 export function Descriptions() {
   return (
-    <Select.Root items={plans}>
-      <Select.Trigger aria-label="Plan">
-        <Select.Value placeholder="Select a plan" />
-        <Select.Icon />
-      </Select.Trigger>
-      <Select.Portal>
-        <Select.Positioner alignItemWithTrigger={false}>
-          <Select.Popup>
-            <Select.List>
-              {plans.map((plan) => (
-                <Select.Item key={plan.value} value={plan.value}>
-                  <Select.ItemIndicator />
-                  <Select.ItemText>{plan.label}</Select.ItemText>
-                  <Select.ItemDescription>{plan.description}</Select.ItemDescription>
-                </Select.Item>
-              ))}
-            </Select.List>
-          </Select.Popup>
-        </Select.Positioner>
-      </Select.Portal>
-    </Select.Root>
+    <Field.Root className="max-w-3xs">
+      <Select.Root items={roles} defaultValue="editor">
+        <Select.Label>Role</Select.Label>
+        <Select.Trigger>
+          <Select.Value />
+          <Select.Icon />
+        </Select.Trigger>
+        <Select.Portal>
+          <Select.Positioner alignItemWithTrigger={false}>
+            <Select.Popup>
+              <Select.List>
+                {roles.map((role) => (
+                  <Select.Item key={role.value} value={role.value}>
+                    <Select.ItemIndicator />
+                    <Select.ItemText>{role.label}</Select.ItemText>
+                    <Select.ItemDescription>{role.description}</Select.ItemDescription>
+                  </Select.Item>
+                ))}
+              </Select.List>
+            </Select.Popup>
+          </Select.Positioner>
+        </Select.Portal>
+      </Select.Root>
+    </Field.Root>
   );
 }

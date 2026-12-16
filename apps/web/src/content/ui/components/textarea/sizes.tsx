@@ -4,14 +4,14 @@ const sizes = ["sm", "md", "lg"] as const;
 
 export function Sizes() {
   return (
-    <div className="flex w-64 flex-col gap-3">
+    <div className="flex w-full max-w-xs flex-col gap-3">
       {sizes.map((size) => (
         <Textarea
           key={size}
-          aria-label={`Size ${size}`}
-          size={size}
           rows={2}
-          placeholder={`Size ${size}`}
+          size={size}
+          aria-label={`Comment, ${size}`}
+          placeholder="Leave a comment…"
         />
       ))}
     </div>

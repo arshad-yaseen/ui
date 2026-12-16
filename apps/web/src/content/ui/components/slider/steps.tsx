@@ -1,11 +1,18 @@
 import { Slider } from "@arshad/ui/components/slider";
 
-const marks = [0, 25, 50, 75, 100];
+const marks = [0, 15, 30, 45, 60];
 
 export function Steps() {
   return (
-    <Slider.Root defaultValue={50} step={25} className="w-64">
-      <Slider.Label>Brightness</Slider.Label>
+    <Slider.Root
+      defaultValue={30}
+      max={60}
+      step={15}
+      locale="en-US"
+      format={{ style: "unit", unit: "minute" }}
+      className="max-w-xs"
+    >
+      <Slider.Label>Remind me before</Slider.Label>
       <Slider.Value />
       <Slider.Control>
         <Slider.Track>

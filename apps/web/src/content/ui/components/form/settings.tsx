@@ -1,29 +1,39 @@
+"use client";
+
+import { useState } from "react";
+import { Button } from "@arshad/ui/components/button";
 import { Field } from "@arshad/ui/components/field";
 import { Form } from "@arshad/ui/components/form";
 import { Input } from "@arshad/ui/components/input";
 import { Select } from "@arshad/ui/components/select";
+import { Switch } from "@arshad/ui/components/switch";
 
-const themes = [
-  { label: "System", value: "system" },
-  { label: "Light", value: "light" },
-  { label: "Dark", value: "dark" },
+const weekdays = [
+  { label: "Monday", value: "monday" },
+  { label: "Saturday", value: "saturday" },
+  { label: "Sunday", value: "sunday" },
 ];
 
 export function Settings() {
+  const [isSaved, setIsSaved] = useState(false);
+
   return (
-    <Form className="max-w-lg gap-0 *:border-current/10 *:py-5 *:not-first:border-t-hairline">
+    <Form
+      className="max-w-lg gap-0 *:border-current/10 *:py-5 *:not-first:border-t-hairline"
+      onFormSubmit={() => setIsSaved(true)}
+    >
       <Field.Root name="workspace" orientation="horizontal">
         <Field.Content>
-          <Field.Label>Workspace</Field.Label>
+          <Field.Label>Workspace name</Field.Label>
           <Field.Description>Shown in the sidebar and in invites.</Field.Description>
         </Field.Content>
         <Input defaultValue="Acme" className="flex-1 basis-52" />
       </Field.Root>
-      <Field.Root name="theme" orientation="horizontal">
-        <Select.Root items={themes} defaultValue="system">
+      <Field.Root name="weekStart" orientation="horizontal">
+        <Select.Root items={weekdays} defaultValue="monday">
           <Field.Content>
-            <Select.Label>Theme</Select.Label>
-            <Field.Description>Follows your device by default.</Field.Description>
+            <Select.Label>First day of the week</Select.Label>
+            <Field.Description>Used in calendars and reports.</Field.Description>
           </Field.Content>
           <Select.Trigger className="flex-1 basis-52">
             <Select.Value />
@@ -33,10 +43,10 @@ export function Settings() {
             <Select.Positioner>
               <Select.Popup>
                 <Select.List>
-                  {themes.map((theme) => (
-                    <Select.Item key={theme.value} value={theme.value}>
+                  {weekdays.map((weekday) => (
+                    <Select.Item key={weekday.value} value={weekday.value}>
                       <Select.ItemIndicator />
-                      <Select.ItemText>{theme.label}</Select.ItemText>
+                      <Select.ItemText>{weekday.label}</Select.ItemText>
                     </Select.Item>
                   ))}
                 </Select.List>
@@ -45,13 +55,18 @@ export function Settings() {
           </Select.Portal>
         </Select.Root>
       </Field.Root>
-      <Field.Root name="domain" orientation="horizontal" disabled>
+      <Field.Root name="twoStep" orientation="horizontal">
         <Field.Content>
-          <Field.Label>Domain</Field.Label>
-          <Field.Description>Contact us to change it.</Field.Description>
+          <Field.Label>Require two-step sign-in</Field.Label>
+          <Field.Description>Members set it up the next time they sign in.</Field.Description>
         </Field.Content>
-        <Input defaultValue="acme.example" className="flex-1 basis-52" />
+        <Switch.Root defaultChecked>
+          <Switch.Thumb />
+        </Switch.Root>
       </Field.Root>
+      <div className="flex justify-end">
+        <Button type="submit">{isSaved ? "Saved" : "Save changes"}</Button>
+      </div>
     </Form>
   );
 }

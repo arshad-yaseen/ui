@@ -1,15 +1,25 @@
+import { Field } from "@arshad/ui/components/field";
 import { Radio } from "@arshad/ui/components/radio";
 
-const sizes = ["sm", "md", "lg"] as const;
+const sizes = [
+  { label: "Small", value: "sm" },
+  { label: "Medium", value: "md" },
+  { label: "Large", value: "lg" },
+] as const;
 
 export function Sizes() {
   return (
-    <Radio.Group defaultValue="md" aria-label="Size" className="flex-row items-center gap-5">
-      {sizes.map((size) => (
-        <Radio.Root key={size} size={size} value={size} aria-label={size}>
-          <Radio.Indicator />
-        </Radio.Root>
-      ))}
-    </Radio.Group>
+    <Field.Root className="w-auto">
+      <Radio.Group defaultValue="md" aria-label="Size" className="flex-row flex-wrap gap-x-7">
+        {sizes.map((size) => (
+          <Field.Item key={size.value}>
+            <Radio.Root size={size.value} value={size.value}>
+              <Radio.Indicator />
+            </Radio.Root>
+            <Field.Label className="font-normal">{size.label}</Field.Label>
+          </Field.Item>
+        ))}
+      </Radio.Group>
+    </Field.Root>
   );
 }

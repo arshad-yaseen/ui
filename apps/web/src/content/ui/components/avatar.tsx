@@ -21,19 +21,16 @@ export const avatar = {
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/avatar/sizes">
         <Sizes />
       </Demo>
 
       <H2>Fallback</H2>
-      <P>Shown while the image loads or if it fails.</P>
       <Demo name="ui/components/avatar/fallback">
         <Fallback />
       </Demo>
 
       <H2>Group</H2>
-      <P>Overlap avatars to show a set of people.</P>
       <Demo name="ui/components/avatar/group">
         <Group />
       </Demo>

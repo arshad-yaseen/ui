@@ -2,7 +2,7 @@ import { Slider } from "@arshad/ui/components/slider";
 
 export function Basic() {
   return (
-    <Slider.Root defaultValue={40} className="w-64">
+    <Slider.Root defaultValue={40} className="max-w-xs">
       <Slider.Label>Volume</Slider.Label>
       <Slider.Value />
       <Slider.Control>

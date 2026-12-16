@@ -4,9 +4,9 @@ import { Input } from "@arshad/ui/components/input";
 export function Basic() {
   return (
     <Field.Root className="max-w-xs">
-      <Field.Label>Name</Field.Label>
-      <Input placeholder="Jane Doe…" autoComplete="name" />
-      <Field.Description>Visible on your profile.</Field.Description>
+      <Field.Label>Billing email</Field.Label>
+      <Input type="email" placeholder="jane@example.com" autoComplete="email" spellCheck={false} />
+      <Field.Description>Receipts and invoices go here.</Field.Description>
     </Field.Root>
   );
 }

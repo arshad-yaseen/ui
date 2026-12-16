@@ -3,22 +3,24 @@ import { Switch } from "@arshad/ui/components/switch";
 
 export function Disabled() {
   return (
-    <div className="flex flex-col gap-3">
-      <Field.Root disabled>
-        <Field.Item>
-          <Switch.Root>
-            <Switch.Thumb />
-          </Switch.Root>
-          <Field.Label>Beta features</Field.Label>
-        </Field.Item>
-      </Field.Root>
-      <Field.Root disabled>
-        <Field.Item>
-          <Switch.Root defaultChecked>
-            <Switch.Thumb />
-          </Switch.Root>
+    <div className="flex w-full max-w-sm flex-col gap-6">
+      <Field.Root disabled orientation="horizontal">
+        <Field.Content>
           <Field.Label>Automatic updates</Field.Label>
-        </Field.Item>
+          <Field.Description>Managed by your organization.</Field.Description>
+        </Field.Content>
+        <Switch.Root defaultChecked>
+          <Switch.Thumb />
+        </Switch.Root>
+      </Field.Root>
+      <Field.Root disabled orientation="horizontal">
+        <Field.Content>
+          <Field.Label>Custom domain</Field.Label>
+          <Field.Description>Available on the Pro plan.</Field.Description>
+        </Field.Content>
+        <Switch.Root>
+          <Switch.Thumb />
+        </Switch.Root>
       </Field.Root>
     </div>
   );
