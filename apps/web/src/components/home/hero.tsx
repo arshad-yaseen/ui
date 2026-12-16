@@ -6,7 +6,7 @@ import { cn } from "@arshad/ui/lib/cn";
 
 const ENTER = cn(
   "starting:translate-y-4 starting:opacity-1 starting:blur-[10px]",
-  "motion-safe:transition-[opacity,filter,translate] motion-safe:duration-1000",
+  "motion-safe:transition-[opacity,filter,translate]! motion-safe:duration-1000",
 );
 
 export function Hero() {
