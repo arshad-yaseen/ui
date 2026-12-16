@@ -13,7 +13,7 @@ export function Steps() {
           <Slider.Thumb />
         </Slider.Track>
       </Slider.Control>
-      <div aria-hidden className="col-span-full flex justify-between">
+      <div aria-hidden className="col-span-full flex justify-between px-2.5">
         {marks.map((mark) => (
           <span key={mark} className="h-1 w-px bg-neutral-400 dark:bg-neutral-600" />
         ))}

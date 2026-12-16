@@ -12,13 +12,12 @@ import { cn } from "@arshad/ui/lib/cn";
 const rootVariants = cva(
   [
     "group/slider grid w-full min-w-0 grid-cols-[1fr_auto] items-baseline gap-x-4 gap-y-2.5",
-    "[--slider-gap:2px] [--slider-surface:var(--color-background)]",
     "data-[orientation=vertical]:inline-flex data-[orientation=vertical]:w-auto data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-center data-[orientation=vertical]:gap-y-2",
   ],
   {
     variants: {
       variant: {
-        line: "[--slider-rail:--spacing(1)] [--slider-thumb:--spacing(2)]",
+        line: "[--slider-rail:--spacing(1.25)] [--slider-thumb:calc(var(--slider-size)-(--spacing(3)))]",
         fill: "[--slider-rail:var(--slider-size)] [--slider-thumb:--spacing(4)]",
       },
       size: {
@@ -33,11 +32,6 @@ const rootVariants = cva(
   },
 );
 
-const DEFAULT_THUMB_ALIGNMENT_BY_VARIANT = {
-  line: "center",
-  fill: "edge",
-} as const;
-
 export type SliderRootProps<Value extends number | readonly number[] = number | readonly number[]> =
   SliderPrimitive.Root.Props<Value> &
     Omit<VariantProps<typeof rootVariants>, "variant"> & {
@@ -47,7 +41,7 @@ export type SliderRootProps<Value extends number | readonly number[] = number | 
 export function Root<Value extends number | readonly number[]>({
   variant = DEFAULT_VARIANT,
   size,
-  thumbAlignment = DEFAULT_THUMB_ALIGNMENT_BY_VARIANT[variant],
+  thumbAlignment = "edge",
   className,
   ...props
 }: SliderRootProps<Value>) {

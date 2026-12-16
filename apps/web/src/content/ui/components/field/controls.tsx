@@ -1,4 +1,6 @@
+import { Checkbox } from "@arshad/ui/components/checkbox";
 import { Field } from "@arshad/ui/components/field";
+import { Radio } from "@arshad/ui/components/radio";
 import { Select } from "@arshad/ui/components/select";
 import { Slider } from "@arshad/ui/components/slider";
 import { Textarea } from "@arshad/ui/components/textarea";
@@ -7,6 +9,11 @@ const roles = [
   { label: "Designer", value: "designer" },
   { label: "Engineer", value: "engineer" },
   { label: "Writer", value: "writer" },
+];
+
+const visibilities = [
+  { label: "Everyone", value: "everyone" },
+  { label: "Teammates", value: "teammates" },
 ];
 
 export function Controls() {
@@ -55,6 +62,32 @@ export function Controls() {
           </Slider.Control>
         </Slider.Root>
         <Field.Description>Applies to every sound.</Field.Description>
+      </Field.Root>
+
+      <Field.Root>
+        <Field.Label>Who can see this</Field.Label>
+        <Radio.Group defaultValue="everyone">
+          {visibilities.map((visibility) => (
+            <Field.Item key={visibility.value}>
+              <Radio.Root value={visibility.value}>
+                <Radio.Indicator />
+              </Radio.Root>
+              <Field.Label className="font-normal">{visibility.label}</Field.Label>
+            </Field.Item>
+          ))}
+        </Radio.Group>
+      </Field.Root>
+
+      <Field.Root>
+        <Field.Item>
+          <Checkbox.Root defaultChecked>
+            <Checkbox.Indicator />
+          </Checkbox.Root>
+          <Field.Content>
+            <Field.Label>Show my status</Field.Label>
+            <Field.Description>Teammates see when you are online.</Field.Description>
+          </Field.Content>
+        </Field.Item>
       </Field.Root>
     </div>
   );
