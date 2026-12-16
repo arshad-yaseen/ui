@@ -1,6 +1,9 @@
 import { avatar } from "@/content/ui/components/avatar";
 import { button } from "@/content/ui/components/button";
 import { dialog } from "@/content/ui/components/dialog";
+import { field } from "@/content/ui/components/field";
+import { fieldset } from "@/content/ui/components/fieldset";
+import { form } from "@/content/ui/components/form";
 import { input } from "@/content/ui/components/input";
 import { loaders } from "@/content/ui/components/loaders";
 import { select } from "@/content/ui/components/select";
@@ -11,5 +14,17 @@ import type { Section } from "@/lib/content";
 export const components: Section = {
   slug: "components",
   title: "Components",
-  articles: [button, input, textarea, select, slider, dialog, avatar, loaders],
+  articles: [
+    button,
+    input,
+    textarea,
+    select,
+    slider,
+    field,
+    fieldset,
+    form,
+    dialog,
+    avatar,
+    loaders,
+  ],
 };
