@@ -11,7 +11,7 @@ import { cn } from "@arshad/ui/lib/cn";
 
 const rootVariants = cva(
   [
-    "group/slider grid w-full min-w-0 grid-cols-[1fr_auto] items-baseline gap-x-4 gap-y-1.5",
+    "group/slider grid w-full min-w-0 grid-cols-[1fr_auto] items-baseline gap-x-4 gap-y-2.5",
     "[--slider-gap:2px] [--slider-surface:var(--color-background)]",
     "data-[orientation=vertical]:inline-flex data-[orientation=vertical]:w-auto data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-center data-[orientation=vertical]:gap-y-2",
   ],

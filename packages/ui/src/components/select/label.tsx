@@ -8,7 +8,7 @@ export function Label({ className, ...props }: SelectLabelProps) {
     <SelectPrimitive.Label
       data-slot="select-label"
       className={cn(
-        "cursor-default text-sm/6 font-medium text-foreground select-none",
+        "cursor-default text-sm font-medium text-foreground select-none",
         "data-disabled:opacity-40",
         className,
       )}
