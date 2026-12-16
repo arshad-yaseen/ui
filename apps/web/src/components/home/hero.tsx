@@ -4,6 +4,11 @@ import { site } from "@/lib/site";
 import { buttonVariants } from "@arshad/ui/components/button";
 import { cn } from "@arshad/ui/lib/cn";
 
+const ENTER = cn(
+  "starting:translate-y-4 starting:opacity-1 starting:blur-[10px]",
+  "motion-safe:transition-[opacity,filter,translate] motion-safe:duration-1000",
+);
+
 export function Hero() {
   return (
     <section
@@ -16,6 +21,7 @@ export function Hero() {
         className={cn(
           "font-serif text-4xl/12 font-medium tracking-tight text-balance sm:text-5xl/16",
           "[text-box:trim-both_cap_alphabetic]",
+          ENTER,
         )}
       >
         Build consistent interfaces.
@@ -27,12 +33,14 @@ export function Hero() {
             "max-w-sm text-base text-pretty md:text-right",
             "[text-box:trim-both_cap_alphabetic]",
             "text-neutral-600 dark:text-neutral-400",
+            ENTER,
+            "motion-safe:delay-120",
           )}
         >
           {site.description}
         </p>
 
-        <div className="flex gap-2">
+        <div className={cn("flex gap-2", ENTER, "motion-safe:delay-220")}>
           <Link href={"/ui" as Route} className={cn(buttonVariants(), "rounded-full")}>
             Explore UI
           </Link>
