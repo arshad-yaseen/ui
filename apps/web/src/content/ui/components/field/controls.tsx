@@ -3,6 +3,7 @@ import { Field } from "@arshad/ui/components/field";
 import { Radio } from "@arshad/ui/components/radio";
 import { Select } from "@arshad/ui/components/select";
 import { Slider } from "@arshad/ui/components/slider";
+import { Switch } from "@arshad/ui/components/switch";
 import { Textarea } from "@arshad/ui/components/textarea";
 
 const roles = [
@@ -88,6 +89,16 @@ export function Controls() {
             <Field.Description>Teammates see when you are online.</Field.Description>
           </Field.Content>
         </Field.Item>
+      </Field.Root>
+
+      <Field.Root orientation="horizontal">
+        <Field.Content>
+          <Field.Label>Quiet hours</Field.Label>
+          <Field.Description>Mutes sounds at night.</Field.Description>
+        </Field.Content>
+        <Switch.Root defaultChecked>
+          <Switch.Thumb />
+        </Switch.Root>
       </Field.Root>
     </div>
   );

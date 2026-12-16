@@ -1,6 +1,7 @@
 import { Basic } from "@/content/ui/components/slider/basic";
 import { Variants } from "@/content/ui/components/slider/variants";
 import { Sizes } from "@/content/ui/components/slider/sizes";
+import { Rounded } from "@/content/ui/components/slider/rounded";
 import { Range } from "@/content/ui/components/slider/range";
 import { Steps } from "@/content/ui/components/slider/steps";
 import { Vertical } from "@/content/ui/components/slider/vertical";
@@ -35,6 +36,12 @@ export const slider = {
       <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/slider/sizes">
         <Sizes />
+      </Demo>
+
+      <H2>Rounded</H2>
+      <P>Round the track and the thumb of a line.</P>
+      <Demo name="ui/components/slider/rounded">
+        <Rounded />
       </Demo>
 
       <H2>Range</H2>
