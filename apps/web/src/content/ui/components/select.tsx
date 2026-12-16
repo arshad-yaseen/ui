@@ -1,10 +1,10 @@
 import { Basic } from "@/content/ui/components/select/basic";
-import { Sizes } from "@/content/ui/components/select/sizes";
 import { Multiple } from "@/content/ui/components/select/multiple";
 import { Grouped } from "@/content/ui/components/select/grouped";
 import { Descriptions } from "@/content/ui/components/select/descriptions";
 import { Icons } from "@/content/ui/components/select/icons";
 import { Avatars } from "@/content/ui/components/select/avatars";
+import { Sizes } from "@/content/ui/components/select/sizes";
 import { Disabled } from "@/content/ui/components/select/disabled";
 import { Invalid } from "@/content/ui/components/select/invalid";
 import { Demo } from "@/components/book/demo";
@@ -22,11 +22,6 @@ export const select = {
     <>
       <Demo name="ui/components/select/basic">
         <Basic />
-      </Demo>
-
-      <H2>Sizes</H2>
-      <Demo name="ui/components/select/sizes">
-        <Sizes />
       </Demo>
 
       <H2>Multiple</H2>
@@ -52,6 +47,11 @@ export const select = {
       <H2>Avatars</H2>
       <Demo name="ui/components/select/avatars">
         <Avatars />
+      </Demo>
+
+      <H2>Sizes</H2>
+      <Demo name="ui/components/select/sizes">
+        <Sizes />
       </Demo>
 
       <H2>Disabled</H2>

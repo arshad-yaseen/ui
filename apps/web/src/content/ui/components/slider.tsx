@@ -1,10 +1,10 @@
 import { Basic } from "@/content/ui/components/slider/basic";
 import { Variants } from "@/content/ui/components/slider/variants";
-import { Sizes } from "@/content/ui/components/slider/sizes";
-import { Rounded } from "@/content/ui/components/slider/rounded";
 import { Range } from "@/content/ui/components/slider/range";
 import { Steps } from "@/content/ui/components/slider/steps";
 import { Vertical } from "@/content/ui/components/slider/vertical";
+import { Sizes } from "@/content/ui/components/slider/sizes";
+import { Rounded } from "@/content/ui/components/slider/rounded";
 import { Disabled } from "@/content/ui/components/slider/disabled";
 import { Invalid } from "@/content/ui/components/slider/invalid";
 import { Demo } from "@/components/book/demo";
@@ -29,16 +29,6 @@ export const slider = {
         <Variants />
       </Demo>
 
-      <H2>Sizes</H2>
-      <Demo name="ui/components/slider/sizes">
-        <Sizes />
-      </Demo>
-
-      <H2>Rounded</H2>
-      <Demo name="ui/components/slider/rounded">
-        <Rounded />
-      </Demo>
-
       <H2>Range</H2>
       <Demo name="ui/components/slider/range">
         <Range />
@@ -52,6 +42,16 @@ export const slider = {
       <H2>Vertical</H2>
       <Demo name="ui/components/slider/vertical">
         <Vertical />
+      </Demo>
+
+      <H2>Sizes</H2>
+      <Demo name="ui/components/slider/sizes">
+        <Sizes />
+      </Demo>
+
+      <H2>Rounded</H2>
+      <Demo name="ui/components/slider/rounded">
+        <Rounded />
       </Demo>
 
       <H2>Disabled</H2>
