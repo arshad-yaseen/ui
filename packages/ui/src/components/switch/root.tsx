@@ -4,7 +4,7 @@ import { cn } from "@arshad/ui/lib/cn";
 
 const rootVariants = cva(
   [
-    "group/switch @container relative inline-flex shrink-0 rounded-sm align-middle",
+    "group/switch relative inline-flex h-(--switch-height) w-(--switch-width) shrink-0 rounded-sm align-middle",
     "cursor-pointer touch-manipulation select-none",
     "before:absolute before:-inset-2 pointer-coarse:before:-inset-5",
     "bg-linear-to-b from-accent-500 to-accent-600 inset-shadow-2xs inset-shadow-white/30",
@@ -28,9 +28,9 @@ const rootVariants = cva(
   {
     variants: {
       size: {
-        sm: "h-4 w-7",
-        md: "h-5 w-9",
-        lg: "h-6 w-11",
+        sm: "[--switch-height:--spacing(4)] [--switch-width:--spacing(7)]",
+        md: "[--switch-height:--spacing(5)] [--switch-width:--spacing(9)]",
+        lg: "[--switch-height:--spacing(6)] [--switch-width:--spacing(11)]",
       },
     },
     defaultVariants: {
