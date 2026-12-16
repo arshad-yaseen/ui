@@ -10,7 +10,7 @@ const indicatorVariants = cva("forced-colors:bg-[Highlight]", {
   variants: {
     variant: {
       line: [
-        "rounded-full bg-linear-to-b from-accent-500 to-accent-600 data-[orientation=vertical]:bg-linear-to-r",
+        "rounded-[inherit] bg-linear-to-b from-accent-500 to-accent-600 data-[orientation=vertical]:bg-linear-to-r",
         "group-data-invalid/slider:from-danger-500 group-data-invalid/slider:to-danger-600",
       ],
       fill: [

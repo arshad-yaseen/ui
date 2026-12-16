@@ -18,7 +18,7 @@ const trackVariants = cva(
     variants: {
       variant: {
         line: [
-          "rounded-full bg-neutral-200 dark:bg-neutral-800",
+          "rounded-xs bg-neutral-200 dark:bg-neutral-800",
           "not-data-disabled:group-hover/slider-control:inset-shadow-black/8 dark:not-data-disabled:group-hover/slider-control:inset-shadow-white/8",
         ],
         fill: [

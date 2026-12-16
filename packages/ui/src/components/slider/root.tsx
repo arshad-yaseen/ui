@@ -17,7 +17,7 @@ const rootVariants = cva(
   {
     variants: {
       variant: {
-        line: "[--slider-rail:--spacing(1.25)] [--slider-thumb:calc(var(--slider-size)-(--spacing(3)))]",
+        line: "[--slider-rail:--spacing(1.5)] [--slider-thumb:calc(var(--slider-size)-(--spacing(3)))]",
         fill: "[--slider-rail:var(--slider-size)] [--slider-thumb:--spacing(4)]",
       },
       size: {
