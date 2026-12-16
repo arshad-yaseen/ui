@@ -141,6 +141,10 @@ Default to stillness. Frequency decides next: an interaction triggered a hundred
 
 ## Forms
 
+- **A field is one column.** Label, control, then description or error, `2.5` apart, with `7` between fields. Only short pairs, like first and last name, share a row.
+- **Settings are rows.** Label and description left, control right, a hairline between rows, stacking when space runs out.
+- **One label style, the right label.** A native input takes the field's label, a select or slider its own, and a bare control an `aria-label`. A group takes a legend, styled as a label, one tier up when it titles a section of fields.
+- **Every control joins its field.** It reads its name, disabled, and invalid state from the field around it.
 - **Typing is never blocked.** A number field accepts any keystroke and explains itself through validation, silence teaches nothing. Paste always works, especially for one time codes.
 - **Submit stays enabled until the request starts.** Pre disabling hides the validation the user needs, disabling in flight prevents duplicates.
 - **Inputs declare their intent.** The right `type` and `inputmode` bring the right keyboard, `autocomplete` enables autofill, spellcheck turns off for emails, codes, and usernames.
