@@ -19,7 +19,7 @@ const indicatorVariants = cva("forced-colors:bg-[Highlight]", {
         "-ms-(--slider-lead) ps-(--slider-lead)",
         "data-[orientation=vertical]:ms-0 data-[orientation=vertical]:-mb-(--slider-lead) data-[orientation=vertical]:px-0 data-[orientation=vertical]:pt-[calc(var(--slider-thumb)/2)] data-[orientation=vertical]:pb-(--slider-lead)",
         "bg-background bg-linear-to-b from-white to-neutral-100/80 forced-colors:bg-none",
-        "ring ring-black/5 not-data-disabled:shadow-sm",
+        "ring ring-black/5 not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)]",
         "dark:from-neutral-800/28 dark:to-neutral-900/25 dark:shadow-[0_0_0_1px_var(--slider-surface)] dark:ring-white/13",
         "data-disabled:bg-neutral-200/50 dark:data-disabled:bg-neutral-800/50 dark:data-disabled:ring-white/19",
       ],

@@ -23,7 +23,7 @@ const buttonRecipe = cva(
         solid: ["bg-(--solid-bg) text-(--solid-fg) *:data-[slot=icon]:text-(--solid-icon)"],
         outline: [
           "bg-(--outline-bg) text-(--plain-fg) *:data-[slot=icon]:text-(--plain-icon)",
-          "ring ring-(--outline-ring) not-data-disabled:shadow-sm",
+          "ring ring-(--outline-ring) not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)]",
         ],
         plain: ["bg-(--plain-bg) text-(--plain-fg) *:data-[slot=icon]:text-(--plain-icon)"],
       },

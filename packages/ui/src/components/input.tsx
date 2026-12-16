@@ -7,7 +7,7 @@ const inputVariants = cva(
     "block w-full rounded-md",
     "bg-background text-foreground",
     "bg-linear-to-b from-white to-neutral-100/80 dark:from-neutral-800/28 dark:to-neutral-900/25",
-    "ring ring-black/8 not-data-disabled:shadow-sm dark:ring-white/10 forced-colors:border",
+    "ring ring-black/8 not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)] dark:ring-white/10 forced-colors:border",
     "inset-shadow-[0_0_0_100vmax] inset-shadow-transparent not-data-disabled:hover:inset-shadow-black/2 dark:not-data-disabled:hover:inset-shadow-white/1.25",
     "placeholder:text-neutral-600 dark:placeholder:text-neutral-400",
     "transition-[color,box-shadow] duration-200 motion-reduce:transition-none",
