@@ -13,6 +13,13 @@
     @slot;
   }
 }
+@custom-variant hover-label {
+  @media (hover: hover) {
+    &:is(:hover, :has(+ input:hover)):not([data-disabled], [data-readonly]) {
+      @slot;
+    }
+  }
+}
 
 @theme {
   --default-transition-timing-function: ease;

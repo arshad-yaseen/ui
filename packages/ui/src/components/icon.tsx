@@ -22,6 +22,7 @@ const icons = {
   ChevronUpDown: <path d="M7 8.5 12 3.5l5 5M7 15.5l5 5 5-5" />,
   Check: <path d="M6 12.75 10.5 17.25 18 6.75" />,
   Plus: <path d="M12 5.5v13M5.5 12h13" />,
+  Minus: <path d="M5.5 12h13" />,
 } satisfies Record<string, ReactNode>;
 
 export type IconName = keyof typeof icons;
