@@ -1,4 +1,5 @@
 import { Basic } from "@/content/ui/components/input/basic";
+import { WithButton } from "@/content/ui/components/input/with-button";
 import { Sizes } from "@/content/ui/components/input/sizes";
 import { Disabled } from "@/content/ui/components/input/disabled";
 import { Invalid } from "@/content/ui/components/input/invalid";
@@ -17,6 +18,11 @@ export const input = {
     <>
       <Demo name="ui/components/input/basic">
         <Basic />
+      </Demo>
+
+      <H2>With button</H2>
+      <Demo name="ui/components/input/with-button">
+        <WithButton />
       </Demo>
 
       <H2>Sizes</H2>

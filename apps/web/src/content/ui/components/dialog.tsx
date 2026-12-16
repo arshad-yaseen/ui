@@ -1,4 +1,5 @@
 import { Basic } from "@/content/ui/components/dialog/basic";
+import { WithForm } from "@/content/ui/components/dialog/with-form";
 import { Scrollable } from "@/content/ui/components/dialog/scrollable";
 import { Nested } from "@/content/ui/components/dialog/nested";
 import { Demo } from "@/components/book/demo";
@@ -16,6 +17,11 @@ export const dialog = {
     <>
       <Demo name="ui/components/dialog/basic">
         <Basic />
+      </Demo>
+
+      <H2>With form</H2>
+      <Demo name="ui/components/dialog/with-form">
+        <WithForm />
       </Demo>
 
       <H2>Scrollable</H2>
