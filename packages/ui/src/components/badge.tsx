@@ -8,8 +8,7 @@ const badgeVariants = cva(
   [
     "inline-flex max-w-full shrink-0 items-center justify-center align-middle",
     "font-medium whitespace-nowrap tabular-nums",
-    "shadow-[0_0.5px_1px_rgb(0_0_0/0.1)] ring inset-shadow-2xs inset-shadow-white/80",
-    "dark:shadow-[0_-1px_0_rgb(255_255_255/0.08)] dark:inset-shadow-transparent",
+    "shadow-[0_0.5px_1px_rgb(0_0_0/0.1)] ring",
     "forced-colors:border forced-colors:bg-none",
     "[:where(&>[data-slot=icon])]:-mx-0.5 [:where(&>[data-slot=icon])]:shrink-0 [:where(&>[data-slot=icon])]:text-(--badge-tint)",
   ],
