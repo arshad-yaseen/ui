@@ -85,7 +85,7 @@ export const slider = {
           {
             name: "thumbAlignment",
             type: '"center" | "edge" | "edge-client-only"',
-            default: '"edge" when fill, "center" otherwise',
+            default: '"edge"',
           },
         ]}
       />
