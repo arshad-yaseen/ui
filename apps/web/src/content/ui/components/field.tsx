@@ -6,7 +6,7 @@ import { Invalid } from "@/content/ui/components/field/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
-import { H2, H3 } from "@arshad/ui/components/prose/heading";
+import { H2 } from "@arshad/ui/components/prose/heading";
 import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
@@ -42,11 +42,8 @@ export const field = {
       </Demo>
 
       <H2>API</H2>
-
-      <H3>
-        <InlineCode>Field.Root</InlineCode>
-      </H3>
       <PropsTable
+        part="Field.Root"
         rows={[{ name: "orientation", type: '"vertical" | "horizontal"', default: '"vertical"' }]}
       />
       <P>

@@ -10,8 +10,7 @@ import { Invalid } from "@/content/ui/components/select/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
-import { H2, H3 } from "@arshad/ui/components/prose/heading";
-import { InlineCode } from "@arshad/ui/components/prose/inline-code";
+import { H2 } from "@arshad/ui/components/prose/heading";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -66,16 +65,14 @@ export const select = {
       </Demo>
 
       <H2>API</H2>
-
-      <H3>
-        <InlineCode>Select.Trigger</InlineCode>
-      </H3>
-      <PropsTable rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]} />
-
-      <H3>
-        <InlineCode>Select.Positioner</InlineCode>
-      </H3>
-      <PropsTable rows={[{ name: "sideOffset", type: "number", default: "4" }]} />
+      <PropsTable
+        part="Select.Trigger"
+        rows={[{ name: "size", type: '"sm" | "md" | "lg"', default: '"md"' }]}
+      />
+      <PropsTable
+        part="Select.Positioner"
+        rows={[{ name: "sideOffset", type: "number", default: "4" }]}
+      />
       <P>
         Plus everything from{" "}
         <A href="https://base-ui.com/react/components/select">Base UI Select</A>.
