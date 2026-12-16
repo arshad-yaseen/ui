@@ -74,7 +74,7 @@ Nested corners are concentric, bending around one shared center. Inner radius eq
 Edges are rings and hairlines, not borders. A ring is a 1px shadow outside the box, so one low opacity holds on any background. Structural lines use `border-hairline`, 0.5px on retina displays.
 
 - **Raised surfaces draw a ring over a drop shadow.** Both use `ring-black/8`, with `dark:ring-white/10` on controls and `dark:ring-white/8` on popups.
-- **Crisp is tight, then soft.** The first shadow layer sits right under the ring, `0 0.5px 1px` at 15%, so the bottom edge reads darker than the top. Popups add a wide, faint layer for lift. Nothing light goes between the fill and the ring, it reads as a gap. Copy the values from an existing control or popup, `shadow-sm` and `shadow-lg` are too loose.
+- **Crisp is tight, then soft.** The first shadow layer sits right under the ring, `0 0.5px 1px` at 15%, so the bottom edge reads darker than the top. Popups add a wide, faint layer for lift. Light controls add a 1px white `inset-ring` highlight. Copy the values from an existing control or popup, `shadow-sm` and `shadow-lg` are too loose.
 - **Never draw the edge inside the surface.** A border or `inset-ring` misses the drop shadow and reads flat. Inset shadows are for hover tints and highlights.
 - **Stacked edges share one box and radius,** so the rings overlap exactly. In light their opacities add up, so the upper ring is lighter.
 - **Dark has no visible drop shadow.** A stacked surface paints its own base under its ring so the edge is even on every side, with a slightly stronger ring than the edge below.
