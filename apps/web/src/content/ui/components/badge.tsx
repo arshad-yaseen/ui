@@ -1,7 +1,6 @@
 import { Basic } from "@/content/ui/components/badge/basic";
 import { Outline } from "@/content/ui/components/badge/outline";
 import { Colors } from "@/content/ui/components/badge/colors";
-import { Sizes } from "@/content/ui/components/badge/sizes";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { H2 } from "@arshad/ui/components/prose/heading";
@@ -27,11 +26,6 @@ export const badge = {
       <H2>Colors</H2>
       <Demo name="ui/components/badge/colors">
         <Colors />
-      </Demo>
-
-      <H2>Sizes</H2>
-      <Demo name="ui/components/badge/sizes">
-        <Sizes />
       </Demo>
 
       <H2>API</H2>
