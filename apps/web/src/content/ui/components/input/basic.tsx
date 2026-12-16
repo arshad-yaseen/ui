@@ -1,5 +1,11 @@
+import { Field } from "@arshad/ui/components/field";
 import { Input } from "@arshad/ui/components/input";
 
 export function Basic() {
-  return <Input aria-label="Name" placeholder="Jane Doe…" className="w-64" />;
+  return (
+    <Field.Root className="max-w-xs">
+      <Field.Label>Full name</Field.Label>
+      <Input placeholder="Jane Doe" autoComplete="name" />
+    </Field.Root>
+  );
 }

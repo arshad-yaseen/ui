@@ -4,9 +4,15 @@ const sizes = ["sm", "md", "lg"] as const;
 
 export function Sizes() {
   return (
-    <div className="flex w-64 flex-col gap-3">
+    <div className="flex w-full max-w-xs flex-col gap-3">
       {sizes.map((size) => (
-        <Input key={size} aria-label={`Size ${size}`} size={size} placeholder={`Size ${size}`} />
+        <Input
+          key={size}
+          type="search"
+          size={size}
+          aria-label={`Search, ${size}`}
+          placeholder="Search projects…"
+        />
       ))}
     </div>
   );

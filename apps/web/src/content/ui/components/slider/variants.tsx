@@ -2,7 +2,7 @@ import { Slider } from "@arshad/ui/components/slider";
 
 export function Variants() {
   return (
-    <div className="flex w-64 flex-col gap-8">
+    <div className="flex w-full max-w-xs flex-col gap-8">
       <Slider.Root defaultValue={50}>
         <Slider.Label>Line</Slider.Label>
         <Slider.Value />

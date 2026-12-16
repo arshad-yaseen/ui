@@ -1,19 +1,19 @@
 import { Select } from "@arshad/ui/components/select";
 
-const themes = [
-  { label: "System", value: "system" },
-  { label: "Light", value: "light" },
-  { label: "Dark", value: "dark" },
+const orders = [
+  { label: "Newest first", value: "newest" },
+  { label: "Oldest first", value: "oldest" },
+  { label: "By name", value: "name" },
 ];
 
 const sizes = ["sm", "md", "lg"] as const;
 
 export function Sizes() {
   return (
-    <div className="flex flex-wrap items-end gap-3">
+    <div className="flex flex-wrap items-center gap-3">
       {sizes.map((size) => (
-        <Select.Root key={size} items={themes} defaultValue="system">
-          <Select.Trigger aria-label={`Font ${size}`} size={size}>
+        <Select.Root key={size} items={orders} defaultValue="newest">
+          <Select.Trigger aria-label={`Sort, ${size}`} size={size}>
             <Select.Value />
             <Select.Icon />
           </Select.Trigger>
@@ -21,10 +21,10 @@ export function Sizes() {
             <Select.Positioner>
               <Select.Popup>
                 <Select.List>
-                  {themes.map((theme) => (
-                    <Select.Item key={theme.value} value={theme.value}>
+                  {orders.map((order) => (
+                    <Select.Item key={order.value} value={order.value}>
                       <Select.ItemIndicator />
-                      <Select.ItemText>{theme.label}</Select.ItemText>
+                      <Select.ItemText>{order.label}</Select.ItemText>
                     </Select.Item>
                   ))}
                 </Select.List>

@@ -1,4 +1,5 @@
 import { Avatar } from "@arshad/ui/components/avatar";
+import { Field } from "@arshad/ui/components/field";
 import { Select } from "@arshad/ui/components/select";
 
 const people = [
@@ -22,25 +23,28 @@ const items = people.map((person) => ({
 
 export function Avatars() {
   return (
-    <Select.Root items={items} defaultValue="lara">
-      <Select.Trigger aria-label="Assignee">
-        <Select.Value />
-        <Select.Icon />
-      </Select.Trigger>
-      <Select.Portal>
-        <Select.Positioner>
-          <Select.Popup>
-            <Select.List>
-              {items.map((item) => (
-                <Select.Item key={item.value} value={item.value}>
-                  <Select.ItemIndicator />
-                  <Select.ItemText>{item.label}</Select.ItemText>
-                </Select.Item>
-              ))}
-            </Select.List>
-          </Select.Popup>
-        </Select.Positioner>
-      </Select.Portal>
-    </Select.Root>
+    <Field.Root className="max-w-3xs">
+      <Select.Root items={items} defaultValue="lara">
+        <Select.Label>Assignee</Select.Label>
+        <Select.Trigger>
+          <Select.Value />
+          <Select.Icon />
+        </Select.Trigger>
+        <Select.Portal>
+          <Select.Positioner>
+            <Select.Popup>
+              <Select.List>
+                {items.map((item) => (
+                  <Select.Item key={item.value} value={item.value}>
+                    <Select.ItemIndicator />
+                    <Select.ItemText>{item.label}</Select.ItemText>
+                  </Select.Item>
+                ))}
+              </Select.List>
+            </Select.Popup>
+          </Select.Positioner>
+        </Select.Portal>
+      </Select.Root>
+    </Field.Root>
   );
 }

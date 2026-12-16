@@ -1,17 +1,18 @@
+import { Field } from "@arshad/ui/components/field";
 import { Select } from "@arshad/ui/components/select";
 
-const plans = [
-  { label: "Hobby", value: "hobby" },
-  { label: "Pro", value: "pro" },
-  { label: "Enterprise", value: "enterprise" },
+const regions = [
+  { label: "Frankfurt", value: "frankfurt" },
+  { label: "Singapore", value: "singapore" },
+  { label: "Virginia", value: "virginia" },
 ];
 
 export function Disabled() {
   return (
-    <div className="flex flex-wrap items-center gap-3">
-      {/* The whole control is disabled. */}
-      <Select.Root items={plans} defaultValue="pro" disabled>
-        <Select.Trigger aria-label="Plan">
+    <Field.Root disabled className="max-w-3xs">
+      <Select.Root items={regions} defaultValue="frankfurt">
+        <Select.Label>Region</Select.Label>
+        <Select.Trigger>
           <Select.Value />
           <Select.Icon />
         </Select.Trigger>
@@ -19,10 +20,10 @@ export function Disabled() {
           <Select.Positioner>
             <Select.Popup>
               <Select.List>
-                {plans.map((plan) => (
-                  <Select.Item key={plan.value} value={plan.value}>
+                {regions.map((region) => (
+                  <Select.Item key={region.value} value={region.value}>
                     <Select.ItemIndicator />
-                    <Select.ItemText>{plan.label}</Select.ItemText>
+                    <Select.ItemText>{region.label}</Select.ItemText>
                   </Select.Item>
                 ))}
               </Select.List>
@@ -30,32 +31,7 @@ export function Disabled() {
           </Select.Positioner>
         </Select.Portal>
       </Select.Root>
-
-      {/* A single option is disabled. */}
-      <Select.Root items={plans} defaultValue="hobby">
-        <Select.Trigger aria-label="Plan">
-          <Select.Value />
-          <Select.Icon />
-        </Select.Trigger>
-        <Select.Portal>
-          <Select.Positioner>
-            <Select.Popup>
-              <Select.List>
-                {plans.map((plan) => (
-                  <Select.Item
-                    key={plan.value}
-                    value={plan.value}
-                    disabled={plan.value === "enterprise"}
-                  >
-                    <Select.ItemIndicator />
-                    <Select.ItemText>{plan.label}</Select.ItemText>
-                  </Select.Item>
-                ))}
-              </Select.List>
-            </Select.Popup>
-          </Select.Positioner>
-        </Select.Portal>
-      </Select.Root>
-    </div>
+      <Field.Description>Set when the project was created.</Field.Description>
+    </Field.Root>
   );
 }

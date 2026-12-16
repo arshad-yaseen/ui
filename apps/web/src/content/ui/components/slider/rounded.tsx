@@ -2,8 +2,8 @@ import { Slider } from "@arshad/ui/components/slider";
 
 export function Rounded() {
   return (
-    <Slider.Root defaultValue={40} className="w-64">
-      <Slider.Label>Volume</Slider.Label>
+    <Slider.Root defaultValue={70} className="max-w-xs">
+      <Slider.Label>Brightness</Slider.Label>
       <Slider.Value />
       <Slider.Control>
         <Slider.Track className="rounded-full">

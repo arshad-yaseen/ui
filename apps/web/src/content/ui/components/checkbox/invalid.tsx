@@ -8,9 +8,9 @@ export function Invalid() {
         <Checkbox.Root>
           <Checkbox.Indicator />
         </Checkbox.Root>
-        <Field.Label>I have read the terms</Field.Label>
+        <Field.Label>I agree to the terms of service</Field.Label>
       </Field.Item>
-      <Field.Error match>Tick the box to create your account.</Field.Error>
+      <Field.Error match>Agree to the terms to create your account.</Field.Error>
     </Field.Root>
   );
 }

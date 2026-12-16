@@ -3,7 +3,7 @@ import { Radio } from "@arshad/ui/components/radio";
 
 const regions = [
   { label: "Frankfurt", value: "frankfurt" },
-  { label: "Singapore", value: "singapore", isFull: true },
+  { label: "Singapore, at capacity", value: "singapore", isFull: true },
   { label: "Virginia", value: "virginia" },
 ];
 
