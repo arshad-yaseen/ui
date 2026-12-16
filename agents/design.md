@@ -81,7 +81,7 @@ Edges are rings and hairlines, not borders. A ring is a 1px shadow outside the b
 
 ## Color
 
-Neutrals carry all of the chrome: surfaces, edges, hover fills, secondary text. Accent is reserved for focus rings, selection, and primary actions. If a state can be expressed in neutral, it should be.
+Neutrals carry all of the chrome: surfaces, edges, hover fills, secondary text. Accent is reserved for focus rings, selection, primary actions, and a status shown in a badge. If a state can be expressed in neutral, it should be.
 
 - **Color carries meaning or stays out.** State, action, or data, always paired with a non-color cue. A favorable number is not green, a bigger bar is not accent, and a gradient is a labelled data scale or nothing.
 - **Neutrals share a temperature.** Grays, edges, and shadows tint toward one hue so every surface feels cut from the same material.

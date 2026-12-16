@@ -1,4 +1,5 @@
 import { avatar } from "@/content/ui/components/avatar";
+import { badge } from "@/content/ui/components/badge";
 import { button } from "@/content/ui/components/button";
 import { checkbox } from "@/content/ui/components/checkbox";
 import { dialog } from "@/content/ui/components/dialog";
@@ -31,6 +32,7 @@ export const components: Section = {
     form,
     dialog,
     avatar,
+    badge,
     loaders,
   ],
 };

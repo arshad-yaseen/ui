@@ -24,6 +24,33 @@ const icons = {
   Plus: <path d="M12 5.5v13M5.5 12h13" />,
   Minus: <path d="M5.5 12h13" />,
   Dot: <circle cx="12" cy="12" r="6.5" fill="currentColor" stroke="none" />,
+  Circle: <circle cx="12" cy="12" r="9" />,
+  CircleQuarter: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 6.5V12h5.5A5.5 5.5 0 0 0 12 6.5Z" fill="currentColor" stroke="none" />
+    </>
+  ),
+  CircleHalf: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 6.5a5.5 5.5 0 0 1 0 11Z" fill="currentColor" stroke="none" />
+    </>
+  ),
+  CircleThreeQuarters: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 6.5A5.5 5.5 0 1 1 6.5 12H12Z" fill="currentColor" stroke="none" />
+    </>
+  ),
+  CircleCheck: (
+    <path
+      d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM8.88 11.57 10.81 13.5 15.08 8.76a1.1 1.1 0 0 1 1.63 1.47L11.67 15.84a1.1 1.1 0 0 1 -1.59 0.04L7.32 13.13a1.1 1.1 0 0 1 1.56 -1.56Z"
+      fill="currentColor"
+      fillRule="evenodd"
+      stroke="none"
+    />
+  ),
 } satisfies Record<string, ReactNode>;
 
 export type IconName = keyof typeof icons;
