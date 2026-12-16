@@ -10,6 +10,7 @@ import { loaders } from "@/content/ui/components/loaders";
 import { radio } from "@/content/ui/components/radio";
 import { select } from "@/content/ui/components/select";
 import { slider } from "@/content/ui/components/slider";
+import { switchArticle } from "@/content/ui/components/switch";
 import { textarea } from "@/content/ui/components/textarea";
 import type { Section } from "@/lib/content";
 
@@ -23,6 +24,7 @@ export const components: Section = {
     select,
     checkbox,
     radio,
+    switchArticle,
     slider,
     field,
     fieldset,
