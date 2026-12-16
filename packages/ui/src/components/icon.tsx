@@ -23,6 +23,7 @@ const icons = {
   Check: <path d="M6 12.75 10.5 17.25 18 6.75" />,
   Plus: <path d="M12 5.5v13M5.5 12h13" />,
   Minus: <path d="M5.5 12h13" />,
+  Dot: <circle cx="12" cy="12" r="6.5" fill="currentColor" stroke="none" />,
 } satisfies Record<string, ReactNode>;
 
 export type IconName = keyof typeof icons;
