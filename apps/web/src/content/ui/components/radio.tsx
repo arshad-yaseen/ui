@@ -22,25 +22,21 @@ export const radio = {
       </Demo>
 
       <H2>Descriptions</H2>
-      <P>Add supporting text below each option.</P>
       <Demo name="ui/components/radio/descriptions">
         <Descriptions />
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/radio/sizes">
         <Sizes />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Disable the whole group or individual options.</P>
       <Demo name="ui/components/radio/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/radio/invalid">
         <Invalid />
       </Demo>

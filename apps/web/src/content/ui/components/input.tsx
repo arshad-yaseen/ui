@@ -20,19 +20,16 @@ export const input = {
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/input/sizes">
         <Sizes />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Prevent interaction with the field.</P>
       <Demo name="ui/components/input/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/input/invalid">
         <Invalid />
       </Demo>

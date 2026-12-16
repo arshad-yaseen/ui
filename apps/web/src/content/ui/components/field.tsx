@@ -22,25 +22,21 @@ export const field = {
       </Demo>
 
       <H2>Horizontal</H2>
-      <P>Puts the text beside the control, and stacks when space runs out.</P>
       <Demo name="ui/components/field/horizontal">
         <Horizontal />
       </Demo>
 
       <H2>Controls</H2>
-      <P>Works with every control.</P>
       <Demo name="ui/components/field/controls">
         <Controls />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Disables the control and dims its text.</P>
       <Demo name="ui/components/field/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error below the control.</P>
       <Demo name="ui/components/field/invalid">
         <Invalid />
       </Demo>

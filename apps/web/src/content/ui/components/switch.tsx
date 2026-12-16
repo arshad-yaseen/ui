@@ -23,31 +23,26 @@ export const switchArticle = {
       </Demo>
 
       <H2>Settings</H2>
-      <P>Put the text first and the switch at the end of the row.</P>
       <Demo name="ui/components/switch/settings">
         <Settings />
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/switch/sizes">
         <Sizes />
       </Demo>
 
       <H2>Rounded</H2>
-      <P>Round the root and the thumb follows.</P>
       <Demo name="ui/components/switch/rounded">
         <Rounded />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Prevent interaction with the switch.</P>
       <Demo name="ui/components/switch/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/switch/invalid">
         <Invalid />
       </Demo>

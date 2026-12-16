@@ -27,55 +27,46 @@ export const slider = {
       </Demo>
 
       <H2>Variants</H2>
-      <P>Two variants, a line and a fill.</P>
       <Demo name="ui/components/slider/variants">
         <Variants />
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/slider/sizes">
         <Sizes />
       </Demo>
 
       <H2>Rounded</H2>
-      <P>Round the track and the thumb of a line.</P>
       <Demo name="ui/components/slider/rounded">
         <Rounded />
       </Demo>
 
       <H2>Range</H2>
-      <P>Select a range with two thumbs.</P>
       <Demo name="ui/components/slider/range">
         <Range />
       </Demo>
 
       <H2>Steps</H2>
-      <P>Snap the value to fixed steps.</P>
       <Demo name="ui/components/slider/steps">
         <Steps />
       </Demo>
 
       <H2>Vertical</H2>
-      <P>Lay the slider out vertically.</P>
       <Demo name="ui/components/slider/vertical">
         <Vertical />
       </Demo>
 
       <H2>Controlled</H2>
-      <P>Control the value from your own state.</P>
       <Demo name="ui/components/slider/controlled">
         <Controlled />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Prevent interaction with the slider.</P>
       <Demo name="ui/components/slider/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/slider/invalid">
         <Invalid />
       </Demo>

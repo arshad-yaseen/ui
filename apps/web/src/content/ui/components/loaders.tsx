@@ -5,7 +5,6 @@ import { Sizes } from "@/content/ui/components/loaders/sizes";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { H2 } from "@arshad/ui/components/prose/heading";
-import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -19,32 +18,22 @@ export const loaders = {
         <Basic />
       </Demo>
 
-      <P>Every loader is one inline SVG, no shared stylesheet and no JavaScript runtime.</P>
-
       <H2>Gallery</H2>
-      <P>Thirty-four named patterns, each exported as its own component.</P>
       <Demo name="ui/components/loaders/gallery">
         <Gallery />
       </Demo>
 
       <H2>Color</H2>
-      <P>
-        Pass any CSS color to <InlineCode>color</InlineCode>.
-      </P>
       <Demo name="ui/components/loaders/color">
         <Color />
       </Demo>
 
       <H2>Sizing</H2>
-      <P>
-        Set <InlineCode>size</InlineCode> to scale a loader.
-      </P>
       <Demo name="ui/components/loaders/sizes">
         <Sizes />
       </Demo>
 
       <H2>API</H2>
-      <P>Every loader accepts the same props.</P>
       <PropsTable
         rows={[
           { name: "size", type: "number", default: "24" },

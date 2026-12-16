@@ -19,16 +19,11 @@ export const dialog = {
       </Demo>
 
       <H2>Scrollable</H2>
-      <P>
-        Long content scrolls inside <InlineCode>Dialog.Body</InlineCode>, and a hairline marks each
-        edge it is cut off at.
-      </P>
       <Demo name="ui/components/dialog/scrollable">
         <Scrollable />
       </Demo>
 
       <H2>Nested</H2>
-      <P>Open a dialog from inside another.</P>
       <Demo name="ui/components/dialog/nested">
         <Nested />
       </Demo>

@@ -24,37 +24,31 @@ export const checkbox = {
       </Demo>
 
       <H2>Description</H2>
-      <P>Add supporting text below the label.</P>
       <Demo name="ui/components/checkbox/description">
         <Description />
       </Demo>
 
       <H2>Group</H2>
-      <P>Share one value between several checkboxes.</P>
       <Demo name="ui/components/checkbox/group">
         <Group />
       </Demo>
 
       <H2>Parent</H2>
-      <P>Let one checkbox control the rest, with a dash when only some are ticked.</P>
       <Demo name="ui/components/checkbox/parent">
         <Parent />
       </Demo>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/checkbox/sizes">
         <Sizes />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Disable the whole group or individual options.</P>
       <Demo name="ui/components/checkbox/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/checkbox/invalid">
         <Invalid />
       </Demo>

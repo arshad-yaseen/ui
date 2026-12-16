@@ -8,7 +8,6 @@ import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
 import { H2 } from "@arshad/ui/components/prose/heading";
-import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -33,29 +32,16 @@ export const button = {
       </Demo>
 
       <H2>Icons</H2>
-      <P>
-        Place an <InlineCode>Icon</InlineCode> on either side of the label. Icon-only buttons need
-        an <InlineCode>aria-label</InlineCode>.
-      </P>
       <Demo name="ui/components/button/icons">
         <Icons />
       </Demo>
 
       <H2>Loading</H2>
-      <P>
-        Pass <InlineCode>disabled</InlineCode> and drop a dot matrix loader in as the icon for a
-        loading state. Mark the loader <InlineCode>aria-hidden</InlineCode>, since the label already
-        says what is happening.
-      </P>
       <Demo name="ui/components/button/loading">
         <Loading />
       </Demo>
 
       <H2>Link</H2>
-      <P>
-        A link keeps its own semantics and takes the button look from{" "}
-        <InlineCode>buttonVariants</InlineCode>, which accepts the same variants.
-      </P>
       <Demo name="ui/components/button/as-link">
         <AsLink />
       </Demo>

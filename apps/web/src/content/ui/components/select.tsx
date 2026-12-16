@@ -24,52 +24,43 @@ export const select = {
       <Demo name="ui/components/select/basic">
         <Basic />
       </Demo>
-      <P>A trigger opens a list of options and shows the chosen value.</P>
 
       <H2>Sizes</H2>
-      <P>Three sizes to fit different layouts.</P>
       <Demo name="ui/components/select/sizes">
         <Sizes />
       </Demo>
 
       <H2>Multiple</H2>
-      <P>Let users choose more than one option.</P>
       <Demo name="ui/components/select/multiple">
         <Multiple />
       </Demo>
 
       <H2>Grouped</H2>
-      <P>Organize options into labeled sections.</P>
       <Demo name="ui/components/select/grouped">
         <Grouped />
       </Demo>
 
       <H2>Descriptions</H2>
-      <P>Add supporting text below each option.</P>
       <Demo name="ui/components/select/descriptions">
         <Descriptions />
       </Demo>
 
       <H2>Icons</H2>
-      <P>Show an icon next to each option.</P>
       <Demo name="ui/components/select/icons">
         <Icons />
       </Demo>
 
       <H2>Avatars</H2>
-      <P>Show an avatar next to each option.</P>
       <Demo name="ui/components/select/avatars">
         <Avatars />
       </Demo>
 
       <H2>Disabled</H2>
-      <P>Disable the whole control or individual options.</P>
       <Demo name="ui/components/select/disabled">
         <Disabled />
       </Demo>
 
       <H2>Invalid</H2>
-      <P>Shows an error state when the value is invalid.</P>
       <Demo name="ui/components/select/invalid">
         <Invalid />
       </Demo>

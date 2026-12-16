@@ -18,13 +18,11 @@ export const form = {
       </Demo>
 
       <H2>Settings</H2>
-      <P>Horizontal fields, one per row.</P>
       <Demo name="ui/components/form/settings">
         <Settings />
       </Demo>
 
       <H2>Server errors</H2>
-      <P>Pass errors from the server by field name.</P>
       <Demo name="ui/components/form/server-errors">
         <ServerErrors />
       </Demo>
