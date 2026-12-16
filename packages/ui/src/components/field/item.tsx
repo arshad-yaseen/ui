@@ -9,7 +9,7 @@ export function Item({ className, ...props }: FieldItemProps) {
       data-slot="field-item"
       className={cn(
         "flex min-w-0 items-start gap-2 text-sm",
-        "*:data-[slot=checkbox]:translate-y-[calc(0.5lh-50%)] *:data-[slot=radio]:translate-y-[calc(0.5lh-50%)]",
+        "*:data-[slot=checkbox]:translate-y-[calc(0.5lh-50%)] *:data-[slot=radio]:translate-y-[calc(0.5lh-50%)] *:data-[slot=switch]:translate-y-[calc(0.5lh-50%)]",
         className,
       )}
       {...props}
