@@ -8,7 +8,7 @@ import { Icon } from "@arshad/ui/components/icon";
 import { cn } from "@arshad/ui/lib/cn";
 
 const CHEVRON = cn(
-  "mt-0.5 hidden size-4 pointer-fine:block",
+  "mt-0.5 hidden size-4 lg:pointer-fine:block",
   "text-neutral-500 dark:text-neutral-400",
   "opacity-0 group-hover:opacity-100",
   "transition-opacity duration-150 motion-reduce:transition-none",
