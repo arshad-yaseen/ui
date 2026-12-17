@@ -12,7 +12,7 @@ export function CheckboxItemIndicator({
   return (
     <MenuPrimitive.CheckboxItemIndicator
       data-slot="menu-checkbox-item-indicator"
-      className={cn("absolute inset-y-0 end-2.5 flex items-center", className)}
+      className={cn("absolute end-2 flex h-6 items-center self-start", className)}
       {...props}
     >
       {children ?? <Icon name="Check" className="size-4" />}

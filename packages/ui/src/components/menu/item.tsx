@@ -11,8 +11,8 @@ export const ITEM = cn(
   "outline-hidden -outline-offset-2 not-data-highlighted:outline-none",
   "[--item-icon:var(--color-neutral-500)] dark:[--item-icon:var(--color-neutral-400)]",
   "data-highlighted:[--item-icon:var(--color-neutral-700)] dark:data-highlighted:[--item-icon:var(--color-neutral-200)]",
-  "[:where(&>[data-slot=icon])]:size-4 [:where(&>[data-slot=icon])]:shrink-0 [:where(&>[data-slot=icon])]:text-(--item-icon)",
-  "*:data-[slot=avatar]:-mx-0.5 *:data-[slot=avatar]:size-5",
+  "[:where(&>[data-slot=icon])]:my-1 [:where(&>[data-slot=icon])]:size-4 [:where(&>[data-slot=icon])]:shrink-0 [:where(&>[data-slot=icon])]:self-start [:where(&>[data-slot=icon])]:text-(--item-icon)",
+  "*:data-[slot=avatar]:-mx-0.5 *:data-[slot=avatar]:my-0.5 *:data-[slot=avatar]:size-5 *:data-[slot=avatar]:self-start",
   "data-disabled:cursor-not-allowed data-disabled:opacity-40 data-disabled:hover:before:hidden",
 );
 

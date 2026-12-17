@@ -2,7 +2,8 @@ import { buttonVariants } from "@arshad/ui/components/button";
 import { Icon } from "@arshad/ui/components/icon";
 import { Menu } from "@arshad/ui/components/menu";
 
-const SHORTCUT = "ms-auto ps-6 font-sans text-xs text-neutral-600 dark:text-neutral-400";
+const SHORTCUT =
+  "ms-auto self-start ps-6 font-sans text-xs/6 text-neutral-600 dark:text-neutral-400";
 
 const folders = ["Marketing", "Product", "Research"];
 
