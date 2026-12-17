@@ -13,6 +13,7 @@ import { radio } from "@/content/ui/components/radio";
 import { select } from "@/content/ui/components/select";
 import { slider } from "@/content/ui/components/slider";
 import { switchArticle } from "@/content/ui/components/switch";
+import { tabs } from "@/content/ui/components/tabs";
 import { textarea } from "@/content/ui/components/textarea";
 import type { Section } from "@/lib/content";
 
@@ -33,6 +34,7 @@ export const components: Section = {
     form,
     dialog,
     menu,
+    tabs,
     avatar,
     badge,
     loaders,
