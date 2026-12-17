@@ -10,9 +10,8 @@ const folders = ["Marketing", "Product", "Research"];
 export function Basic() {
   return (
     <Menu.Root>
-      <Menu.Trigger className={buttonVariants({ variant: "outline" })}>
-        Actions
-        <Icon name="ChevronDown" />
+      <Menu.Trigger aria-label="Actions" className={buttonVariants({ variant: "outline" })}>
+        <Icon name="Ellipsis" />
       </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner>

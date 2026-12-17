@@ -53,9 +53,9 @@ export function CheckboxAndRadio() {
 
   return (
     <Menu.Root>
-      <Menu.Trigger className={buttonVariants({ variant: "outline" })}>
+      <Menu.Trigger className={buttonVariants({ variant: "plain" })}>
+        <Icon name="ArrowUpDown" />
         Sort
-        <Icon name="ChevronDown" />
       </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner>

@@ -6,6 +6,7 @@ import { buttonVariants } from "@arshad/ui/components/button";
 import { Icon } from "@arshad/ui/components/icon";
 import { Menu } from "@arshad/ui/components/menu";
 import { useTheme } from "@arshad/ui/hooks/use-theme";
+import { cn } from "@arshad/ui/lib/cn";
 
 const themes = [
   { value: "system", label: "System", icon: "Monitor" },
@@ -18,13 +19,14 @@ export function Submenu() {
 
   return (
     <Menu.Root>
-      <Menu.Trigger className={buttonVariants({ variant: "plain" })}>
-        <Avatar.Root aria-hidden className="size-5">
+      <Menu.Trigger
+        aria-label="Account"
+        className={cn(buttonVariants({ variant: "plain" }), "rounded-full p-0")}
+      >
+        <Avatar.Root aria-hidden>
           <Avatar.Image src="/avatars/lara.webp" alt="" />
           <Avatar.Fallback>LT</Avatar.Fallback>
         </Avatar.Root>
-        Lara Tucci
-        <Icon name="ChevronUpDown" />
       </Menu.Trigger>
       <Menu.Portal>
         <Menu.Positioner>

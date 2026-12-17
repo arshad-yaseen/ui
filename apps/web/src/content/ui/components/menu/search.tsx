@@ -89,7 +89,7 @@ export function Search() {
   return (
     <Menu.FilterProvider autoHighlight value={query} onValueChange={setQuery}>
       <Menu.Root>
-        <Menu.Trigger className={buttonVariants({ variant: "outline" })}>
+        <Menu.Trigger className={buttonVariants({ variant: "plain" })}>
           <Icon name="Filter" />
           Filter
         </Menu.Trigger>

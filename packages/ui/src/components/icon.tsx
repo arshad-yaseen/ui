@@ -20,6 +20,7 @@ const icons = {
       <path d="M7 1.75a5.25 5.25 0 0 1 0 10.5Z" fill="currentColor" stroke="none" />
     </>
   ),
+  ArrowUpDown: <path d="M4.25 11.5v-9M1.75 5l2.5-2.5L6.75 5M9.75 2.5v9M7.25 9l2.5 2.5L12.25 9" />,
   ArrowUpRight: <path d="M3.75 10.25l6.5-6.5M5 3.75h5.25V9" />,
   ChevronLeft: <path d="M8.5 4l-3 3 3 3" />,
   ChevronRight: <path d="M5.5 4l3 3-3 3" />,
@@ -30,6 +31,13 @@ const icons = {
   Plus: <path d="M7 2.5v9M2.5 7h9" />,
   Minus: <path d="M3.25 7h7.5" />,
   Close: <path d="M3.5 3.5l7 7M10.5 3.5l-7 7" />,
+  Ellipsis: (
+    <g fill="currentColor" stroke="none">
+      <circle cx="2.75" cy="7" r="1.25" />
+      <circle cx="7" cy="7" r="1.25" />
+      <circle cx="11.25" cy="7" r="1.25" />
+    </g>
+  ),
   Link: (
     <path d="M6.1 3.9 7.6 2.4a2.83 2.83 0 0 1 4 4L10.1 7.9M7.9 10.1 6.4 11.6a2.83 2.83 0 0 1-4-4L3.9 6.1M5.4 8.6l3.2-3.2" />
   ),
