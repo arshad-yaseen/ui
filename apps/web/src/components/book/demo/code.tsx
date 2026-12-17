@@ -27,6 +27,7 @@ export function Code({ code }: CodeProps) {
       className={cn(
         "relative rounded-b-lg border-hairline border-t-0 border-current/10 bg-clip-padding",
         "bg-neutral-100/20 dark:bg-neutral-900/20",
+        "has-[pre:focus-visible]:outline-2 has-[pre:focus-visible]:-outline-offset-1 has-[pre:focus-visible]:outline-ring",
       )}
     >
       <CodeBlock
@@ -34,8 +35,8 @@ export function Code({ code }: CodeProps) {
         ref={codeRef}
         code={code}
         className={cn(
-          "border-0",
-          isExpanded ? "pb-14" : "max-h-15 overflow-hidden mask-b-from-20% mask-b-to-80%",
+          "border-0 has-focus-visible:outline-0",
+          isExpanded ? "pb-14" : "max-h-15 overflow-clip mask-b-from-20% mask-b-to-80%",
         )}
       />
       <Button
