@@ -8,6 +8,7 @@ import { fieldset } from "@/content/ui/components/fieldset";
 import { form } from "@/content/ui/components/form";
 import { input } from "@/content/ui/components/input";
 import { loaders } from "@/content/ui/components/loaders";
+import { menu } from "@/content/ui/components/menu";
 import { radio } from "@/content/ui/components/radio";
 import { select } from "@/content/ui/components/select";
 import { slider } from "@/content/ui/components/slider";
@@ -31,6 +32,7 @@ export const components: Section = {
     fieldset,
     form,
     dialog,
+    menu,
     avatar,
     badge,
     loaders,

@@ -34,6 +34,7 @@ export const checkbox = {
       </Demo>
 
       <H2>Parent</H2>
+      <P>One checkbox controls the rest, with a dash when only some are checked.</P>
       <Demo name="ui/components/checkbox/parent">
         <Parent />
       </Demo>

@@ -8,6 +8,7 @@ import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
 import { H2 } from "@arshad/ui/components/prose/heading";
+import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -32,16 +33,23 @@ export const button = {
       </Demo>
 
       <H2>Icons</H2>
+      <P>
+        An icon-only button needs an <InlineCode>aria-label</InlineCode>.
+      </P>
       <Demo name="ui/components/button/icons">
         <Icons />
       </Demo>
 
       <H2>Loading</H2>
+      <P>Disable the button and put a loader beside its label.</P>
       <Demo name="ui/components/button/loading">
         <Loading />
       </Demo>
 
       <H2>Link</H2>
+      <P>
+        Use <InlineCode>buttonVariants</InlineCode> to style a link as a button.
+      </P>
       <Demo name="ui/components/button/as-link">
         <AsLink />
       </Demo>

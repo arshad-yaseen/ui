@@ -5,6 +5,7 @@ import { Sizes } from "@/content/ui/components/loaders/sizes";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { H2 } from "@arshad/ui/components/prose/heading";
+import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -19,6 +20,9 @@ export const loaders = {
       </Demo>
 
       <H2>Gallery</H2>
+      <P>
+        Import a loader by its name, such as <InlineCode>dot-matrix/ripple</InlineCode>.
+      </P>
       <Demo name="ui/components/loaders/gallery">
         <Gallery />
       </Demo>

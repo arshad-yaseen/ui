@@ -25,6 +25,7 @@ export const dialog = {
       </Demo>
 
       <H2>Scrollable</H2>
+      <P>Only the body scrolls. The header and footer stay in place.</P>
       <Demo name="ui/components/dialog/scrollable">
         <Scrollable />
       </Demo>

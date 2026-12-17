@@ -4,6 +4,7 @@ import { ServerErrors } from "@/content/ui/components/form/server-errors";
 import { Demo } from "@/components/book/demo";
 import { A } from "@arshad/ui/components/prose/anchor";
 import { H2 } from "@arshad/ui/components/prose/heading";
+import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -23,6 +24,9 @@ export const form = {
       </Demo>
 
       <H2>Server errors</H2>
+      <P>
+        Pass <InlineCode>errors</InlineCode> by field name.
+      </P>
       <Demo name="ui/components/form/server-errors">
         <ServerErrors />
       </Demo>

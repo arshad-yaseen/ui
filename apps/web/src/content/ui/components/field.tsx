@@ -21,6 +21,7 @@ export const field = {
       </Demo>
 
       <H2>Horizontal</H2>
+      <P>The control moves below the text when space runs out.</P>
       <Demo name="ui/components/field/horizontal">
         <Horizontal />
       </Demo>

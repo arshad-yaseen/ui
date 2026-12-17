@@ -26,6 +26,7 @@ export const avatar = {
       </Demo>
 
       <H2>Fallback</H2>
+      <P>Shown while the image loads, or if it fails.</P>
       <Demo name="ui/components/avatar/fallback">
         <Fallback />
       </Demo>

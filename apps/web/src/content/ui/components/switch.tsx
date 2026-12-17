@@ -32,6 +32,7 @@ export const switchArticle = {
       </Demo>
 
       <H2>Rounded</H2>
+      <P>Round the root and the thumb follows.</P>
       <Demo name="ui/components/switch/rounded">
         <Rounded />
       </Demo>
