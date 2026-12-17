@@ -3,7 +3,8 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@arshad/ui/lib/cn";
 
 export const ITEM = cn(
-  "relative isolate flex scroll-my-1 items-center gap-2 px-2.5 py-1 pointer-coarse:py-3.5",
+  "relative isolate flex scroll-my-1 items-center gap-2 py-1 pe-2.5 pointer-coarse:py-3.5",
+  "has-[>:is([data-slot=icon],[data-slot=avatar]):first-child:not([data-slot=menu-submenu-trigger]>:last-child)]:[--item-inset:0px] [:where(&)]:ps-[calc(--spacing(2.5)+var(--item-inset,0px))]",
   "cursor-pointer text-sm/6 text-foreground select-none",
   "before:absolute before:inset-x-[calc(--spacing(1)-1px)] before:-inset-y-px before:-z-10 before:rounded-[calc(var(--radius-md)+1px)]",
   "data-highlighted:before:bg-neutral-200 dark:data-highlighted:before:bg-neutral-800/50",
