@@ -19,7 +19,7 @@ export function Sidebar({ nav }: SidebarProps) {
         {nav.map((group) => (
           <div key={group.title ?? group.items[0]?.href} className="flex flex-col gap-2">
             {group.title && <p className="text-sm font-medium">{group.title}</p>}
-            <NavList items={group.items} />
+            <NavList label={group.title ?? "Overview"} items={group.items} />
           </div>
         ))}
       </nav>
