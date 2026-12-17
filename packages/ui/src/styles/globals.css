@@ -33,7 +33,7 @@
   --text-2xs--line-height: calc(16 / 11);
   --text-2xs--letter-spacing: 0.02em;
 
-  --radius-md: 0.3125rem;
+  --radius-md: 0.375rem;
 
   --font-serif:
     "Iowan Old Style BT", "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, serif;
