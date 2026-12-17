@@ -25,6 +25,7 @@ export const select = {
       </Demo>
 
       <H2>Multiple</H2>
+      <P>The list stays open while you choose.</P>
       <Demo name="ui/components/select/multiple">
         <Multiple />
       </Demo>

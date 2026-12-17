@@ -22,11 +22,13 @@ export const menu = {
       </Demo>
 
       <H2>Search</H2>
+      <P>Typing also finds items inside submenus.</P>
       <Demo name="ui/components/menu/search">
         <Search />
       </Demo>
 
       <H2>Checkbox and radio</H2>
+      <P>The menu stays open while you choose.</P>
       <Demo name="ui/components/menu/checkbox-and-radio">
         <CheckboxAndRadio />
       </Demo>
@@ -42,6 +44,7 @@ export const menu = {
       </Demo>
 
       <H2>Multiple triggers</H2>
+      <P>Several buttons can open the same menu.</P>
       <Demo name="ui/components/menu/multiple-triggers">
         <MultipleTriggers />
       </Demo>

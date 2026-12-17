@@ -17,6 +17,7 @@ export const fieldset = {
       </Demo>
 
       <H2>Disabled</H2>
+      <P>Disables every field in the group at once.</P>
       <Demo name="ui/components/fieldset/disabled">
         <Disabled />
       </Demo>
