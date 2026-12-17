@@ -3,6 +3,7 @@ import { Search } from "@/content/ui/components/menu/search";
 import { CheckboxAndRadio } from "@/content/ui/components/menu/checkbox-and-radio";
 import { Descriptions } from "@/content/ui/components/menu/descriptions";
 import { Submenu } from "@/content/ui/components/menu/submenu";
+import { Links } from "@/content/ui/components/menu/links";
 import { MultipleTriggers } from "@/content/ui/components/menu/multiple-triggers";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -41,6 +42,12 @@ export const menu = {
       <H2>Submenu</H2>
       <Demo name="ui/components/menu/submenu">
         <Submenu />
+      </Demo>
+
+      <H2>Links</H2>
+      <P>Links work with your router and can open in a new tab.</P>
+      <Demo name="ui/components/menu/links">
+        <Links />
       </Demo>
 
       <H2>Multiple triggers</H2>
