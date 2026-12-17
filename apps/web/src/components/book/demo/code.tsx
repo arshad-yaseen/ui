@@ -35,7 +35,7 @@ export function Code({ code }: CodeProps) {
         code={code}
         className={cn(
           "border-0",
-          isExpanded ? "pb-14" : "max-h-24 overflow-hidden mask-b-from-20% mask-b-to-80%",
+          isExpanded ? "pb-14" : "max-h-15 overflow-hidden mask-b-from-20% mask-b-to-80%",
         )}
       />
       <Button
