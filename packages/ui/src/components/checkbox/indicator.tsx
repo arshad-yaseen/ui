@@ -23,12 +23,12 @@ export function Indicator({ className, children, ...props }: CheckboxIndicatorPr
         <>
           <Icon
             name="Check"
-            strokeWidth={3}
+            strokeWidth={1.75}
             className={cn(MARK, "group-data-checked/checkbox-indicator:opacity-100")}
           />
           <Icon
             name="Minus"
-            strokeWidth={3}
+            strokeWidth={1.75}
             className={cn(MARK, "group-data-indeterminate/checkbox-indicator:opacity-100")}
           />
         </>
