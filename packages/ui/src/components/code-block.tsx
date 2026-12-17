@@ -42,7 +42,7 @@ export function CodeBlock({
       className: cn(
         "overflow-auto rounded-lg p-4 text-sm/6",
         "border-hairline border-current/10",
-        "[&_pre]:focus-visible:outline-hidden",
+        "has-focus-visible:outline-2 has-focus-visible:-outline-offset-1 has-focus-visible:outline-ring [&_pre]:outline-none",
         className,
       ),
       style: { ...THEME, ...style },
