@@ -13,6 +13,11 @@ export function Arrow({ className, children, ...props }: MenuArrowProps) {
       className={cn(
         "pointer-events-none",
         "data-[side=bottom]:bottom-full data-[side=top]:top-full data-[side=top]:rotate-180",
+        "data-[side=left]:left-[calc(100%-5px)] data-[side=left]:rotate-90",
+        "data-[side=right]:right-[calc(100%-5px)] data-[side=right]:-rotate-90",
+        "[--arrow-edge:var(--color-black)]/8 dark:[--arrow-edge:var(--color-white)]/8",
+        "not-dark:data-[side=top]:[--arrow-edge:var(--color-black)]/25",
+        "not-dark:data-[side=left]:[--arrow-edge:var(--color-black)]/16 not-dark:data-[side=right]:[--arrow-edge:var(--color-black)]/16",
         className,
       )}
       {...props}
@@ -23,10 +28,7 @@ export function Arrow({ className, children, ...props }: MenuArrowProps) {
             d={`${OUTLINE}V8H0Z`}
             className="fill-background stroke-background forced-colors:fill-[Canvas] forced-colors:stroke-[Canvas]"
           />
-          <path
-            d={OUTLINE}
-            className="stroke-black/8 not-forced-colors:dark:stroke-white/8 forced-colors:stroke-[CanvasText]"
-          />
+          <path d={OUTLINE} className="stroke-(--arrow-edge) forced-colors:stroke-[CanvasText]" />
         </svg>
       )}
     </MenuPrimitive.Arrow>
