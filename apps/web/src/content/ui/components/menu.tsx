@@ -5,10 +5,12 @@ import { Descriptions } from "@/content/ui/components/menu/descriptions";
 import { Submenu } from "@/content/ui/components/menu/submenu";
 import { Links } from "@/content/ui/components/menu/links";
 import { MultipleTriggers } from "@/content/ui/components/menu/multiple-triggers";
+import { Arrow } from "@/content/ui/components/menu/arrow";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
 import { A } from "@arshad/ui/components/prose/anchor";
 import { H2 } from "@arshad/ui/components/prose/heading";
+import { InlineCode } from "@arshad/ui/components/prose/inline-code";
 import { P } from "@arshad/ui/components/prose/paragraph";
 import type { Article } from "@/lib/content";
 
@@ -54,6 +56,14 @@ export const menu = {
       <P>Several buttons can open the same menu.</P>
       <Demo name="ui/components/menu/multiple-triggers">
         <MultipleTriggers />
+      </Demo>
+
+      <H2>Arrow</H2>
+      <P>
+        Raise <InlineCode>sideOffset</InlineCode> to make room for it.
+      </P>
+      <Demo name="ui/components/menu/arrow">
+        <Arrow />
       </Demo>
 
       <H2>API</H2>
