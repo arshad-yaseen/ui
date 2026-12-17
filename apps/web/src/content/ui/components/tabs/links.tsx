@@ -15,7 +15,7 @@ export function Links() {
 
   return (
     <Tabs.Root value={pathname}>
-      <Tabs.List variant="line" aria-label="Pages">
+      <Tabs.List variant="line" aria-label="Components">
         {pages.map(({ href, label }) => (
           <Tabs.Tab key={href} value={href} nativeButton={false} render={<Link href={href} />}>
             {label}
