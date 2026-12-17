@@ -11,7 +11,7 @@ export function Clear({ className, children, ...props }: MenuClearProps) {
       className={cn(
         "absolute end-0 top-0 flex h-10 w-8 items-center justify-center rounded-md pointer-coarse:h-13",
         "cursor-pointer text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white",
-        "transition-colors duration-200 motion-reduce:transition-none",
+        "transition-[color] duration-200 motion-reduce:transition-none",
         "data-disabled:cursor-not-allowed data-disabled:opacity-40",
         className,
       )}

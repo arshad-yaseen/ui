@@ -20,7 +20,7 @@ export function A<T extends string>({ href, className, ...props }: AProps<T>) {
         "underline underline-offset-2",
         "text-neutral-900 decoration-neutral-400 dark:text-white dark:decoration-neutral-600",
         "hover:decoration-neutral-500 dark:hover:decoration-neutral-500",
-        "transition-colors motion-reduce:transition-none",
+        "transition-[text-decoration-color] motion-reduce:transition-none",
         className,
       )}
     />

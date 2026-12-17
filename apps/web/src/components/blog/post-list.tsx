@@ -25,7 +25,7 @@ export function PostList({ posts }: PostListProps) {
               "w-fit font-serif text-2xl tracking-tight text-pretty",
               "text-accent-500 dark:text-accent-400",
               "hover:text-accent-600 dark:hover:text-accent-300",
-              "transition-colors duration-150 motion-reduce:transition-none",
+              "transition-[color] duration-150 motion-reduce:transition-none",
             )}
           >
             {post.title}
