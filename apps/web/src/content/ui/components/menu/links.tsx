@@ -19,7 +19,9 @@ export function Links() {
             </Menu.LinkItem>
             <Menu.Separator />
             <Menu.LinkItem closeOnClick href={`${site.repository}/issues`} target="_blank">
-              <span>Report an issue</span>
+              <span>
+                Report an issue<span className="sr-only"> (opens in a new tab)</span>
+              </span>
               <Icon name="ArrowUpRight" className="ms-auto" />
             </Menu.LinkItem>
           </Menu.Popup>
