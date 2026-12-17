@@ -16,7 +16,7 @@ export default function UiLayout({ children }: PropsWithChildren) {
         <div className="mx-auto flex max-w-(--layout-width)">
           <Sidebar nav={nav(ui)} />
           <main className="min-w-0 flex-1 pt-8 pb-32 md:pl-6">
-            <article className="flex flex-col gap-6">{children}</article>
+            <article className="flex flex-col gap-6 [&>:is(h2,h3)+p]:-mt-3">{children}</article>
             <Pagination pages={links} />
           </main>
         </div>
