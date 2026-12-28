@@ -22,7 +22,7 @@ export function NavLink<T extends string>({ href, isExact, children }: NavLinkPr
       href={href}
       aria-current={isCurrent ? "page" : undefined}
       className={cn(
-        "-mx-2.5 flex min-h-8 items-center rounded-md px-2.5 py-1 text-sm/6",
+        "-mx-2.5 flex min-h-8 items-center rounded-md px-2.5 py-1 text-sm/6 pointer-coarse:min-h-13",
         "focus:not-focus-visible:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
         isActive
           ? [

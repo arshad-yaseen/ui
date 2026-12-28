@@ -12,8 +12,8 @@ export function Sidebar({ nav }: SidebarProps) {
     <aside
       className={cn(
         "sticky top-(--header-height) hidden md:block",
-        "h-[calc(100dvh-var(--header-height))] w-(--sidebar-width) shrink-0",
-        "self-start py-8 pr-6",
+        "-ml-3.5 h-[calc(100dvh-var(--header-height))] w-[calc(var(--sidebar-width)+--spacing(3.5))] shrink-0",
+        "self-start overflow-y-auto overscroll-contain py-8 pr-6 pl-3.5",
       )}
     >
       <nav className="flex flex-col gap-8">
