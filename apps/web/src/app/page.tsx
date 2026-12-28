@@ -1,3 +1,4 @@
+import { Footer } from "@/components/home/footer";
 import { Hero } from "@/components/home/hero";
 import { Header } from "@/components/site/header";
 import { JsonLd } from "@/components/site/json-ld";
@@ -11,6 +12,7 @@ export default function Home() {
         <JsonLd schema={websiteJsonLd()} />
         <Hero />
       </main>
+      <Footer />
     </>
   );
 }
