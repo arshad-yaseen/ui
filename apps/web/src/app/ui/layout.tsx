@@ -6,7 +6,6 @@ import { ui } from "@/content/ui";
 import { nav, pages } from "@/lib/content";
 
 export default function UiLayout({ children }: PropsWithChildren) {
-  // Client components get titles, never the article bodies.
   const links = pages(ui).map(({ href, article }) => ({ title: article.title, href }));
 
   return (
