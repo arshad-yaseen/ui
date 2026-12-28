@@ -32,11 +32,19 @@ export function Hero() {
     <section
       style={style}
       className={cn(
-        "pt-14 pb-20 sm:pt-20",
+        "pt-14 pb-20 [--window-width:--spacing(344)] sm:pt-20",
         "[--ring:var(--color-accent-500)]",
         ACCENTS[accent].className,
       )}
     >
+      <div
+        aria-hidden
+        className={cn(
+          "pointer-events-none fixed inset-x-(--layout-padding) inset-y-0 z-10 max-lg:hidden",
+          "mx-auto max-w-(--window-width) border-x-hairline border-current/10",
+        )}
+      />
+
       <div
         ref={popupContainer}
         className={cn(
@@ -80,8 +88,10 @@ export function Hero() {
         </a>
       </div>
 
-      <div className={cn("mx-auto mt-14 max-w-344 sm:mt-16", ENTER, "motion-safe:delay-220")}>
-        <Dashboard className={RADII} />
+      <div className="-mx-(--layout-padding) mt-14 border-y-hairline border-current/10 sm:mt-16 lg:px-(--layout-padding)">
+        <div className={cn("mx-auto max-w-(--window-width)", ENTER, "motion-safe:delay-220")}>
+          <Dashboard className={RADII} />
+        </div>
       </div>
     </section>
   );

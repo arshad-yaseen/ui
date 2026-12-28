@@ -114,17 +114,11 @@ export function Dashboard({ className }: DashboardProps) {
     <div
       ref={popupContainer}
       className={cn(
-        "[--card-radius:calc(--spacing(8)*var(--corners))] [--window-inset:--spacing(1)] [--window-radius:calc(--spacing(14)*var(--corners))] md:[--window-inset:--spacing(2)]",
+        "[--card-radius:calc(--spacing(8)*var(--corners))] [--sheet-radius:calc(--spacing(10)*var(--corners))]",
         className,
       )}
     >
-      <div
-        className={cn(
-          "flex rounded-(--window-radius) p-(--window-inset) text-sm md:h-191",
-          "bg-neutral-200/50 ring ring-black/8 dark:bg-white/4 dark:ring-white/10 forced-colors:border",
-          "shadow-control dark:shadow-none",
-        )}
-      >
+      <div className="flex bg-neutral-200/50 text-sm md:h-191 md:p-2 dark:bg-white/4">
         <Sidebar
           view={view}
           onViewChange={setView}
@@ -132,11 +126,11 @@ export function Dashboard({ className }: DashboardProps) {
         />
         <div
           className={cn(
-            "relative isolate flex min-w-0 flex-1 flex-col overflow-clip rounded-[max(0px,calc(var(--window-radius)-var(--window-inset)))]",
-            "bg-background shadow-control ring ring-black/8 dark:shadow-none dark:ring-white/8",
+            "relative isolate flex min-w-0 flex-1 flex-col overflow-clip bg-background",
+            "md:rounded-(--sheet-radius) md:shadow-control md:ring md:ring-black/8 dark:md:shadow-none dark:md:ring-white/8",
           )}
         >
-          <div className="flex h-13 shrink-0 items-center gap-1 ps-4 pe-3 pointer-coarse:gap-5.5">
+          <div className="flex h-13 shrink-0 items-center gap-1 px-4 md:pe-3 pointer-coarse:gap-5.5">
             <h2 className="me-auto min-w-0 font-medium">
               <span className="max-md:hidden">{view.name}</span>
               <ViewMenu
@@ -172,7 +166,7 @@ export function Dashboard({ className }: DashboardProps) {
             ref={list}
             tabIndex={-1}
             data-selecting={selected.length > 0 ? "" : undefined}
-            className="group/list flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto p-3 pt-0 outline-none data-selecting:pb-16"
+            className="group/list flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-4 pb-4 outline-none data-selecting:pb-16 md:px-3 md:pb-3"
           >
             {groups.map(({ option, issues: members }) => (
               <Group
