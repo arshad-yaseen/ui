@@ -4,7 +4,7 @@ import { Input as InputPrimitive } from "@base-ui/react/input";
 
 const inputVariants = cva(
   [
-    "block w-full rounded-md text-sm/6 pointer-coarse:min-h-13 pointer-coarse:text-base/6",
+    "block w-full rounded-md text-sm/6 pointer-coarse:text-base/6",
     "bg-background text-foreground",
     "bg-linear-to-b from-white to-neutral-100/80 dark:from-neutral-800/28 dark:to-neutral-900/25",
     "ring ring-black/8 not-data-disabled:shadow-control dark:ring-white/10 forced-colors:border",

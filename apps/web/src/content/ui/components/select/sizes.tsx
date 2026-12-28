@@ -10,7 +10,7 @@ const sizes = ["sm", "md", "lg"] as const;
 
 export function Sizes() {
   return (
-    <div className="flex flex-wrap items-center gap-3">
+    <div className="flex flex-wrap items-center gap-3 pointer-coarse:gap-y-6">
       {sizes.map((size) => (
         <Select.Root key={size} items={orders} defaultValue="newest">
           <Select.Trigger aria-label={`Sort, ${size}`} size={size}>

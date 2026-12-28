@@ -130,7 +130,7 @@ Default to stillness. Frequency decides next: an interaction triggered a hundred
 
 ## Interaction
 
-- **Targets are generous.** A visual target under 24px still gets a 24px hit area, 44px on touch, and the gap between a control and its label is part of the target. No dead zones.
+- **Targets are generous.** A visual target under 24px still gets a 24px hit area, 44px on touch, and the gap between a control and its label is part of the target. No dead zones. A standalone text field keeps its height on touch, and only its text grows, to 16px.
 - **Hover is an enhancement.** Hover styles sit behind `@media (hover: hover)` so touch never sticks in a hovered state.
 - **The cursor says what a click does.** Everything clickable shows the pointer, draggable controls show grab and grabbing, disabled controls and options show not-allowed even when readonly, text fields keep the text cursor, and readonly fields, labels, group labels, and anything a click does nothing to keep the arrow.
 - **Menus open on press.** Dropdowns trigger on mousedown, not click. The first tooltip in a group waits, its siblings show instantly, and disabled buttons never carry tooltips because keyboard users cannot reach them.
