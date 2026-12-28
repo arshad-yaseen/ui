@@ -7,7 +7,10 @@ export function Separator({ className, ...props }: SelectSeparatorProps) {
   return (
     <SelectPrimitive.Separator
       data-slot="select-separator"
-      className={cn("mx-2 my-1 h-px bg-black/10 dark:bg-white/10", className)}
+      className={cn(
+        "mx-2.5 my-1 border-t-hairline border-black/10 dark:border-white/10",
+        className,
+      )}
       {...props}
     />
   );
