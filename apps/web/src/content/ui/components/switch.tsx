@@ -3,6 +3,7 @@ import { Settings } from "@/content/ui/components/switch/settings";
 import { Sizes } from "@/content/ui/components/switch/sizes";
 import { Rounded } from "@/content/ui/components/switch/rounded";
 import { Disabled } from "@/content/ui/components/switch/disabled";
+import { ReadOnly } from "@/content/ui/components/switch/read-only";
 import { Invalid } from "@/content/ui/components/switch/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -40,6 +41,11 @@ export const switchArticle = {
       <H2>Disabled</H2>
       <Demo name="ui/components/switch/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/switch/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>

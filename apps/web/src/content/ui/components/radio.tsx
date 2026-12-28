@@ -2,6 +2,7 @@ import { Basic } from "@/content/ui/components/radio/basic";
 import { Descriptions } from "@/content/ui/components/radio/descriptions";
 import { Sizes } from "@/content/ui/components/radio/sizes";
 import { Disabled } from "@/content/ui/components/radio/disabled";
+import { ReadOnly } from "@/content/ui/components/radio/read-only";
 import { Invalid } from "@/content/ui/components/radio/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -34,6 +35,11 @@ export const radio = {
       <H2>Disabled</H2>
       <Demo name="ui/components/radio/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/radio/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>

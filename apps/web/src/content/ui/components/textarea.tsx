@@ -1,6 +1,7 @@
 import { Basic } from "@/content/ui/components/textarea/basic";
 import { Sizes } from "@/content/ui/components/textarea/sizes";
 import { Disabled } from "@/content/ui/components/textarea/disabled";
+import { ReadOnly } from "@/content/ui/components/textarea/read-only";
 import { Invalid } from "@/content/ui/components/textarea/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -27,6 +28,11 @@ export const textarea = {
       <H2>Disabled</H2>
       <Demo name="ui/components/textarea/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/textarea/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>

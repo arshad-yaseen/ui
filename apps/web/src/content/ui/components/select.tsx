@@ -6,6 +6,7 @@ import { Icons } from "@/content/ui/components/select/icons";
 import { Avatars } from "@/content/ui/components/select/avatars";
 import { Sizes } from "@/content/ui/components/select/sizes";
 import { Disabled } from "@/content/ui/components/select/disabled";
+import { ReadOnly } from "@/content/ui/components/select/read-only";
 import { Invalid } from "@/content/ui/components/select/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -58,6 +59,11 @@ export const select = {
       <H2>Disabled</H2>
       <Demo name="ui/components/select/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/select/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>

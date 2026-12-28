@@ -11,7 +11,7 @@ const triggerVariants = cva(
     "ring ring-black/8 not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)] dark:ring-white/10 forced-colors:border",
     "inset-shadow-[0_0_0_100vmax] inset-shadow-transparent hover-open:inset-shadow-black/2 dark:hover-open:inset-shadow-white/1.25",
     "data-disabled:cursor-not-allowed data-disabled:bg-neutral-200/50 data-disabled:opacity-40 data-disabled:ring-black/12 dark:data-disabled:bg-neutral-800/50 dark:data-disabled:ring-white/16",
-    "not-data-disabled:data-readonly:cursor-default",
+    "readonly:cursor-default readonly:bg-neutral-200/50 readonly:bg-none readonly:shadow-none dark:readonly:bg-black/30",
     "data-invalid:ring-danger-500/50 dark:data-invalid:ring-danger-500/50",
     "focus:not-focus-visible:outline-hidden focus-visible:outline-2 focus-visible:-outline-offset-1 focus-visible:outline-ring data-invalid:focus-visible:outline-danger-500",
     "transition-[background-color,box-shadow,color] duration-200 motion-reduce:transition-none",

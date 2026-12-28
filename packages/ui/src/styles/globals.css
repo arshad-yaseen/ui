@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 @custom-variant hover-open {
   @media (hover: hover) {
-    &:hover:not([data-disabled]) {
+    &:hover:not([data-disabled], [data-readonly]) {
       @slot;
     }
   }
@@ -13,6 +13,7 @@
     @slot;
   }
 }
+@custom-variant readonly (&:is([readonly], [data-readonly]):not(:disabled, [data-disabled]));
 @custom-variant hover-label {
   @media (hover: hover) {
     &:is(:hover, :has(+ input:hover)):not([data-disabled], [data-readonly]) {

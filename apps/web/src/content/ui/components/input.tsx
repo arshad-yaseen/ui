@@ -2,6 +2,7 @@ import { Basic } from "@/content/ui/components/input/basic";
 import { WithButton } from "@/content/ui/components/input/with-button";
 import { Sizes } from "@/content/ui/components/input/sizes";
 import { Disabled } from "@/content/ui/components/input/disabled";
+import { ReadOnly } from "@/content/ui/components/input/read-only";
 import { Invalid } from "@/content/ui/components/input/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -33,6 +34,11 @@ export const input = {
       <H2>Disabled</H2>
       <Demo name="ui/components/input/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/input/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>

@@ -4,6 +4,7 @@ import { Group } from "@/content/ui/components/checkbox/group";
 import { Parent } from "@/content/ui/components/checkbox/parent";
 import { Sizes } from "@/content/ui/components/checkbox/sizes";
 import { Disabled } from "@/content/ui/components/checkbox/disabled";
+import { ReadOnly } from "@/content/ui/components/checkbox/read-only";
 import { Invalid } from "@/content/ui/components/checkbox/invalid";
 import { Demo } from "@/components/book/demo";
 import { PropsTable } from "@/components/book/props-table";
@@ -47,6 +48,11 @@ export const checkbox = {
       <H2>Disabled</H2>
       <Demo name="ui/components/checkbox/disabled">
         <Disabled />
+      </Demo>
+
+      <H2>Read-only</H2>
+      <Demo name="ui/components/checkbox/read-only">
+        <ReadOnly />
       </Demo>
 
       <H2>Invalid</H2>
