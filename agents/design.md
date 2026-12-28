@@ -113,7 +113,7 @@ Tables for precise lookup, prose for one conclusion, charts only when the relati
 - **State never changes font weight.** Selected tabs and hovered links change color, not weight, so text never reflows.
 - **Theme switches do not animate.** Transitions pause while the theme flips, otherwise every hover transition fires at once.
 - **Everything dynamic reserves its space.** Images declare dimensions, skeletons mirror the exact size of what they stand in for.
-- **Nothing on screen shifts.** Arriving content takes its placeholder's place or appears where nothing stood, never pushing what is already shown.
+- **No layout shifts.** A loader or skeleton gives way to the real UI in the same place and size, and nothing that arrives, updates, or leaves moves what is already shown.
 
 ## Motion
 
