@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Avatar } from "@arshad/ui/components/avatar";
 import { Button } from "@arshad/ui/components/button";
 import { Checkbox } from "@arshad/ui/components/checkbox";
-import { Sync } from "@arshad/ui/components/dot-matrix/sync";
+import { Loader } from "@arshad/ui/components/loader";
 import { Field } from "@arshad/ui/components/field";
 import { Form } from "@arshad/ui/components/form";
 import { Icon } from "@arshad/ui/components/icon";
@@ -51,7 +51,7 @@ const submitLabels = {
   idle: "Post job",
   posting: (
     <>
-      <Sync aria-hidden />
+      <Loader aria-hidden />
       Posting…
     </>
   ),

@@ -1,10 +1,10 @@
 import { Button } from "@arshad/ui/components/button";
-import { Diffusion } from "@arshad/ui/components/dot-matrix/diffusion";
+import { Loader } from "@arshad/ui/components/loader";
 
 export function Loading() {
   return (
     <Button variant="outline" disabled>
-      <Diffusion aria-hidden />
+      <Loader aria-hidden />
       Generating…
     </Button>
   );

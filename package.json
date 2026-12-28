@@ -12,7 +12,6 @@
     "typecheck": "turbo run typecheck",
     "lint": "oxlint",
     "format": "oxfmt",
-    "generate": "turbo run generate",
     "screenshot": "bun run --cwd packages/ui screenshot"
   },
   "devDependencies": {
