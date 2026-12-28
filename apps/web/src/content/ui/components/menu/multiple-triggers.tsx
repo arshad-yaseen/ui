@@ -25,7 +25,7 @@ export function MultipleTriggers() {
         {pages.map((page) => (
           <li
             key={page}
-            className="flex items-center gap-2 border-black/10 py-1 not-first:border-t-hairline dark:border-white/10"
+            className="flex items-center gap-2 border-black/10 py-1 not-first:border-t-hairline dark:border-white/10 pointer-coarse:py-2.5"
           >
             <span className="min-w-0 flex-1 truncate">{page}</span>
             <span className="text-neutral-600 dark:text-neutral-400">

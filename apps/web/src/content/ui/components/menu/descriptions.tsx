@@ -21,7 +21,7 @@ export function Descriptions() {
       <Menu.Root>
         <Menu.Trigger
           aria-label="Choose a merge method"
-          className={cn(buttonVariants(), "rounded-s-none px-2")}
+          className={cn(buttonVariants(), "rounded-s-none px-2 pointer-coarse:px-5")}
         >
           <Icon name="ChevronDown" />
         </Menu.Trigger>

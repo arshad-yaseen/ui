@@ -14,7 +14,7 @@ export function Thumb({ className, ...props }: SwitchThumbProps) {
         "data-unchecked:ring-black/15 data-unchecked:data-invalid:ring-danger-500/50 contrast-more:data-unchecked:ring-black/50",
         "origin-left data-checked:origin-right data-checked:translate-x-[calc(var(--switch-width)-var(--switch-height))]",
         "rtl:origin-right rtl:data-checked:origin-left rtl:data-checked:translate-x-[calc(var(--switch-height)-var(--switch-width))]",
-        "not-data-disabled:not-data-readonly:group-active/switch:scale-x-115",
+        "not-data-disabled:not-readonly:group-active/switch:scale-x-115",
         "readonly:shadow-none",
         "forced-colors:bg-[ButtonText] forced-colors:data-checked:bg-[HighlightText]",
         "transition-[translate,scale,transform-origin,box-shadow] duration-200 ease-in-out motion-reduce:transition-none",

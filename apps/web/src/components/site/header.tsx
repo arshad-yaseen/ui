@@ -18,7 +18,7 @@ export function Header({ pages }: HeaderProps) {
       )}
     >
       <div className="mx-auto flex h-(--header-height) max-w-(--layout-width) items-center justify-between">
-        <ParentLink pages={pages} className="shrink-0">
+        <ParentLink pages={pages} className="touch-target relative shrink-0">
           <Logo className="h-5.5" />
         </ParentLink>
         <ThemeToggle className="rounded-full" />

@@ -7,9 +7,9 @@ const OUTLINE_SURFACE =
 
 const buttonRecipe = cva(
   [
-    "relative isolate inline-flex items-center justify-center gap-x-2 rounded-md font-medium",
+    "relative isolate inline-flex items-center justify-center gap-x-2 rounded-md text-sm/6 font-medium",
     "forced-colors:border",
-    "cursor-pointer touch-manipulation",
+    "touch-target cursor-pointer",
     "focus:not-focus-visible:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
     "data-disabled:cursor-not-allowed data-disabled:opacity-40",
     "transition-[background-color,box-shadow,color,scale] duration-200 motion-reduce:transition-none",
@@ -23,7 +23,7 @@ const buttonRecipe = cva(
         solid: ["bg-(--solid-bg) text-(--solid-fg) *:data-[slot=icon]:text-(--solid-icon)"],
         outline: [
           "bg-(--outline-bg) text-(--plain-fg) *:data-[slot=icon]:text-(--plain-icon)",
-          "ring ring-(--outline-ring) not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)]",
+          "ring ring-(--outline-ring) not-data-disabled:shadow-control",
         ],
         plain: ["bg-(--plain-bg) text-(--plain-fg) *:data-[slot=icon]:text-(--plain-icon)"],
       },
@@ -65,9 +65,9 @@ const buttonRecipe = cva(
         ],
       },
       size: {
-        sm: ["min-h-7 px-2 py-0.5 text-sm/6", "*:data-[slot=icon]:size-3.5"],
-        md: ["min-h-8 px-2.5 py-1 text-sm/6", "*:data-[slot=icon]:size-4"],
-        lg: ["min-h-9 px-3 py-1.5 text-sm/6", "*:data-[slot=icon]:size-4.5"],
+        sm: ["min-h-7 px-2 py-0.5", "*:data-[slot=icon]:size-3.5"],
+        md: ["min-h-8 px-2.5 py-1", "*:data-[slot=icon]:size-4"],
+        lg: ["min-h-9 px-3 py-1.5", "*:data-[slot=icon]:size-4.5"],
       },
     },
     compoundVariants: [
