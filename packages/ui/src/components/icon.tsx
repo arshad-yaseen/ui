@@ -111,12 +111,6 @@ const icons = {
   ),
   Dot: <circle cx="7" cy="7" r="3.75" fill="currentColor" stroke="none" />,
   Circle: <circle cx="7" cy="7" r="5.25" />,
-  CircleQuarter: (
-    <>
-      <circle cx="7" cy="7" r="5.25" />
-      <path d="M7 3.75V7h3.25A3.25 3.25 0 0 0 7 3.75Z" fill="currentColor" stroke="none" />
-    </>
-  ),
   CircleHalf: (
     <>
       <circle cx="7" cy="7" r="5.25" />
