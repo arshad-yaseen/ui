@@ -21,6 +21,15 @@ export const introduction = {
         Components are built on <A href="https://base-ui.com">Base UI</A>, unstyled accessible
         primitives, and styled with <A href="https://tailwindcss.com">Tailwind CSS</A>.
       </P>
+      <P>
+        Every component is built to WCAG 2.2 AA, works with a keyboard and touch in every major
+        browser, and respects dark mode, high contrast, and reduced motion. The home page, live demo
+        included, scores 100 on Lighthouse.
+      </P>
+      <P>
+        More components are on the way. I add each one when I need it, so it starts from a real
+        interface.
+      </P>
     </>
   ),
 } satisfies Article;
