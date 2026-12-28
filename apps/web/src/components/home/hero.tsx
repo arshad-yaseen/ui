@@ -1,5 +1,12 @@
+"use client";
+
 import type { Route } from "next";
 import Link from "next/link";
+import { useRef, useState, type CSSProperties } from "react";
+import { Dashboard } from "@/components/home/dashboard";
+import { ACCENTS, Accent, type AccentName } from "@/components/home/hero/accent";
+import { Corners } from "@/components/home/hero/corners";
+import { Lights } from "@/components/home/hero/lights";
 import { site } from "@/lib/site";
 import { buttonVariants } from "@arshad/ui/components/button";
 import { cn } from "@arshad/ui/lib/cn";
@@ -9,48 +16,72 @@ const ENTER = cn(
   "motion-safe:transition-[opacity,filter,translate]! motion-safe:duration-1000",
 );
 
+const RADII =
+  "[--radius-md:calc(--spacing(4)*var(--corners))] [--radius-sm:calc(--spacing(2.5)*var(--corners))] [--radius-xs:calc(--spacing(0.75)*var(--corners))]";
+
+const DEFAULT_CORNERS = 35;
+
 export function Hero() {
+  const [accent, setAccent] = useState<AccentName>("blue");
+  const [corners, setCorners] = useState(DEFAULT_CORNERS);
+  const popupContainer = useRef<HTMLDivElement>(null);
+
+  const style = { "--corners": corners / 100 } as CSSProperties;
+
   return (
     <section
+      style={style}
       className={cn(
-        "mx-auto grid max-w-(--layout-width) gap-8 pt-16 sm:pt-24",
-        "md:grid-cols-2 md:gap-x-12",
+        "pt-14 pb-20 sm:pt-20",
+        "[--ring:var(--color-accent-500)]",
+        ACCENTS[accent].className,
       )}
     >
-      <h1
+      <div
+        ref={popupContainer}
         className={cn(
-          "font-serif text-4xl/12 font-medium tracking-tight text-balance sm:text-5xl/16",
-          "[text-box:trim-both_cap_alphabetic]",
-          ENTER,
+          "mx-auto max-w-(--layout-width)",
+          "[--spacing:0.25rem] sm:[--spacing:0.375rem]",
+          "[--text-base:--spacing(3.75)] [--text-sm:--spacing(3.75)]",
+          RADII,
         )}
       >
-        Build consistent interfaces.
-      </h1>
-
-      <div className="flex flex-col items-start gap-10 md:items-end md:justify-between md:gap-4">
-        <p
-          className={cn(
-            "max-w-sm text-base text-pretty md:text-right",
-            "[text-box:trim-both_cap_alphabetic]",
-            "text-neutral-600 dark:text-neutral-400",
-            ENTER,
-            "motion-safe:delay-120",
-          )}
+        <div
+          className={cn("font-serif text-4xl/12 font-medium tracking-tight sm:text-5xl/12", ENTER)}
         >
-          {site.description}
-        </p>
-
-        <div className={cn("flex gap-2", ENTER, "motion-safe:delay-220")}>
-          <Link href={"/ui" as Route} className={cn(buttonVariants(), "rounded-full")}>
-            Explore UI
-          </Link>
-          <a
-            href={site.repository}
-            className={cn(buttonVariants({ variant: "outline" }), "rounded-full")}
-          >
-            GitHub
-          </a>
+          <h1 className="inline">Build consistent interfaces</h1> in{" "}
+          <span className="whitespace-nowrap">
+            <Accent value={accent} onValueChange={setAccent} popupContainer={popupContainer} />
+            {"\u200a,"}
+          </span>{" "}
+          with <Corners value={corners} onValueChange={setCorners} /> corners and the{" "}
+          <span className="whitespace-nowrap">
+            lights <Lights />
+            {"\u200a."}
+          </span>
         </div>
+      </div>
+
+      <div
+        className={cn(
+          "mx-auto mt-8 flex max-w-(--layout-width) gap-2",
+          ENTER,
+          "motion-safe:delay-120",
+        )}
+      >
+        <Link href={"/ui" as Route} className={cn(buttonVariants(), "rounded-full")}>
+          Explore UI
+        </Link>
+        <a
+          href={site.repository}
+          className={cn(buttonVariants({ variant: "outline" }), "rounded-full")}
+        >
+          GitHub
+        </a>
+      </div>
+
+      <div className={cn("mx-auto mt-14 max-w-344 sm:mt-16", ENTER, "motion-safe:delay-220")}>
+        <Dashboard className={RADII} />
       </div>
     </section>
   );
