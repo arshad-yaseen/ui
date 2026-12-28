@@ -1,9 +1,10 @@
 import { createCn } from "cn/config";
 
-// `hairline` is a project border width. Without this the merge engine reads it as a
-// border color and drops it whenever a border-color class follows in the same call.
 export const cn = createCn({
   extend: {
+    theme: {
+      shadow: ["control", "popup"],
+    },
     classGroups: {
       "border-w": ["border-hairline"],
       "border-w-x": ["border-x-hairline"],

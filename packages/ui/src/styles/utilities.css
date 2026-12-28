@@ -1,0 +1,15 @@
+@theme {
+  --shadow-control: 0 0.5px 1px rgb(0 0 0 / 0.15), 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-popup:
+    0 0.5px 1px rgb(0 0 0 / 0.15), 0 2px 4px rgb(0 0 0 / 0.08), 0 12px 24px -4px rgb(0 0 0 / 0.1);
+}
+
+@utility touch-target {
+  @variant pointer-coarse {
+    &::before {
+      content: "";
+      position: absolute;
+      inset: min(0px, calc((100% - --spacing(13)) / 2));
+    }
+  }
+}

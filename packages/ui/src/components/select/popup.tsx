@@ -12,7 +12,7 @@ export function Popup({ className, ...props }: SelectPopupProps) {
         "[--select-scroll-arrow-height:--spacing(7)]",
         "overflow-hidden rounded-[calc(var(--radius-md)+(--spacing(1)))] bg-clip-padding outline-hidden",
         "bg-background text-foreground",
-        "shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_2px_4px_rgb(0_0_0/0.08),0_12px_24px_-4px_rgb(0_0_0/0.1)]",
+        "shadow-popup",
         "ring ring-black/8 dark:ring-white/8",
         "transition-[scale,opacity] duration-100 ease-out motion-reduce:transition-none",
         "data-starting-style:scale-[0.98] data-starting-style:opacity-0",

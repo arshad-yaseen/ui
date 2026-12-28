@@ -12,7 +12,7 @@ const rootVariants = cva(
     "data-unchecked:from-white data-unchecked:to-neutral-100/80 data-unchecked:ring-black/15 data-unchecked:inset-shadow-transparent",
     "dark:data-unchecked:from-neutral-800/28 dark:data-unchecked:to-neutral-900/25 dark:data-unchecked:ring-white/25",
     "contrast-more:data-unchecked:ring-black/50 dark:contrast-more:data-unchecked:ring-white/50",
-    "not-data-disabled:shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)]",
+    "not-data-disabled:shadow-control",
     "inset-ring-[100vmax] inset-ring-transparent hover-label:inset-ring-black/10 data-unchecked:hover-label:inset-ring-black/4 dark:hover-label:inset-ring-white/8",
     "focus:not-focus-visible:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-invalid:focus-visible:outline-danger-500",
     "not-data-unchecked:data-invalid:from-danger-500 not-data-unchecked:data-invalid:to-danger-600 not-data-unchecked:data-invalid:ring-danger-700",

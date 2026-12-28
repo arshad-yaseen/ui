@@ -18,7 +18,7 @@ const indicatorVariants = cva(
         fill: [
           "-z-10 h-(--active-tab-height) w-(--active-tab-width) translate-x-(--active-tab-left) translate-y-(--active-tab-top) rounded-[inherit]",
           "bg-background bg-linear-to-b from-white to-neutral-100/80",
-          "shadow-[0_0.5px_1px_rgb(0_0_0/0.15),0_1px_2px_rgb(0_0_0/0.04)] ring ring-black/5",
+          "shadow-control ring ring-black/5",
           "dark:from-neutral-800 dark:to-neutral-800/75 dark:shadow-[0_0_0_1px_var(--color-background)] dark:ring-white/13",
           "data-[activation-direction=left]:origin-right data-[activation-direction=right]:origin-left",
           "group-has-[[data-active]~[role=tab]:active]/tabs-list:origin-left rtl:group-has-[[data-active]~[role=tab]:active]/tabs-list:origin-right",
