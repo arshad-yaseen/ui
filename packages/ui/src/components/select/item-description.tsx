@@ -13,7 +13,7 @@ export function ItemDescription({ render, className, ...props }: SelectItemDescr
       ...props,
       className: cn(
         "col-start-2 min-w-0 truncate pb-0.5",
-        "text-xs text-neutral-500 dark:text-neutral-400",
+        "text-xs text-neutral-600 dark:text-neutral-400",
         className,
       ),
     },

@@ -15,7 +15,7 @@ export function PostList({ posts }: PostListProps) {
         <li key={post.slug} className="flex flex-col gap-1">
           <time
             dateTime={post.date}
-            className="text-sm text-neutral-500 tabular-nums dark:text-neutral-400"
+            className="text-sm text-neutral-600 tabular-nums dark:text-neutral-400"
           >
             {formatDate(post.date, { month: "short" })}
           </time>

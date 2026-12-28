@@ -9,7 +9,7 @@ export function GroupLabel({ className, ...props }: SelectGroupLabelProps) {
       data-slot="select-group-label"
       className={cn(
         "cursor-default py-1.5 ps-8.5 pe-4 select-none",
-        "text-xs font-medium text-neutral-500 dark:text-neutral-400",
+        "text-xs font-medium text-neutral-600 dark:text-neutral-400",
         className,
       )}
       {...props}
