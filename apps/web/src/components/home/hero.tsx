@@ -16,6 +16,12 @@ const ENTER = cn(
   "motion-safe:transition-[opacity,filter,translate]! motion-safe:duration-1000",
 );
 
+const LINE = cn(
+  "absolute inset-x-0 border-t-hairline border-current/10",
+  "starting:scale-x-0 starting:opacity-0",
+  "motion-safe:transition-[scale,opacity]! motion-safe:duration-1000",
+);
+
 const RADII =
   "[--radius-md:calc(--spacing(4)*var(--corners))] [--radius-sm:calc(--spacing(2.5)*var(--corners))] [--radius-xs:calc(--spacing(0.75)*var(--corners))]";
 
@@ -41,7 +47,9 @@ export function Hero() {
         aria-hidden
         className={cn(
           "pointer-events-none fixed inset-x-(--layout-padding) inset-y-0 z-10 max-lg:hidden",
-          "mx-auto max-w-(--window-width) border-x-hairline border-current/10",
+          "mx-auto max-w-(--window-width) origin-top border-x-hairline border-current/10",
+          "starting:scale-y-0 starting:opacity-0",
+          "motion-safe:transition-[scale,opacity]! motion-safe:delay-120 motion-safe:duration-1000",
         )}
       />
 
@@ -88,8 +96,16 @@ export function Hero() {
         </a>
       </div>
 
-      <div className="-mx-(--layout-padding) mt-14 border-y-hairline border-current/10 sm:mt-16 lg:px-(--layout-padding)">
-        <div className={cn("mx-auto max-w-(--window-width)", ENTER, "motion-safe:delay-220")}>
+      <div className="relative -mx-(--layout-padding) mt-14 border-y-hairline border-transparent sm:mt-16 lg:px-(--layout-padding)">
+        <div aria-hidden className={cn(LINE, "bottom-full motion-safe:delay-240")} />
+        <div aria-hidden className={cn(LINE, "top-full motion-safe:delay-360")} />
+        <div
+          className={cn(
+            "mx-auto max-w-(--window-width)",
+            ENTER,
+            "motion-safe:delay-600 starting:translate-y-0",
+          )}
+        >
           <Dashboard className={RADII} />
         </div>
       </div>
