@@ -11,6 +11,7 @@ export function Corners({ value, onValueChange }: CornersProps) {
       value={value}
       onValueChange={onValueChange}
       format={{ style: "unit", unit: "percent" }}
+      thumbAlignment="edge-client-only"
       className="inline-grid w-30 align-middle sm:w-38"
     >
       <Slider.Control>
