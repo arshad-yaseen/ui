@@ -82,7 +82,7 @@ export function Hero() {
         className={cn(
           "mx-auto mt-8 flex max-w-(--layout-width) gap-2",
           ENTER,
-          "motion-safe:delay-120",
+          "motion-safe:delay-360",
         )}
       >
         <Link href={"/ui" as Route} className={cn(buttonVariants(), "rounded-full")}>
@@ -103,7 +103,7 @@ export function Hero() {
           className={cn(
             "mx-auto max-w-(--window-width)",
             ENTER,
-            "motion-safe:delay-600 starting:translate-y-0",
+            "motion-safe:delay-900 starting:translate-y-0",
           )}
         >
           <Dashboard className={RADII} />

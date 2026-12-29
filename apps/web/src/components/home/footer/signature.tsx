@@ -27,7 +27,7 @@ export function Signature({ className, ...props }: SignatureProps) {
         pathLength={1}
         className={cn(
           STROKE,
-          "motion-safe:delay-1080 motion-safe:duration-366 motion-safe:ease-[cubic-bezier(0.369,0,0.698,0.378)]",
+          "motion-safe:delay-1380 motion-safe:duration-366 motion-safe:ease-[cubic-bezier(0.369,0,0.698,0.378)]",
         )}
       />
       <path
@@ -35,7 +35,7 @@ export function Signature({ className, ...props }: SignatureProps) {
         pathLength={1}
         className={cn(
           STROKE,
-          "motion-safe:delay-1446 motion-safe:duration-576 motion-safe:ease-[cubic-bezier(0.374,0.224,0.684,0.619)]",
+          "motion-safe:delay-1746 motion-safe:duration-576 motion-safe:ease-[cubic-bezier(0.374,0.224,0.684,0.619)]",
         )}
       />
       <path
@@ -43,7 +43,7 @@ export function Signature({ className, ...props }: SignatureProps) {
         pathLength={1}
         className={cn(
           STROKE,
-          "motion-safe:delay-2022 motion-safe:duration-858 motion-safe:ease-[cubic-bezier(0.288,0.513,0.583,1)]",
+          "motion-safe:delay-2322 motion-safe:duration-858 motion-safe:ease-[cubic-bezier(0.288,0.513,0.583,1)]",
         )}
       />
     </svg>
