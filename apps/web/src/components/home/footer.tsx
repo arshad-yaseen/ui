@@ -5,9 +5,7 @@ import { cn } from "@arshad/ui/lib/cn";
 export function Footer() {
   return (
     <footer className="px-(--layout-padding) pb-10 text-center text-sm text-neutral-600 dark:text-neutral-400">
-      <span className="motion-safe:transition-opacity! motion-safe:delay-1140 motion-safe:duration-1000 starting:opacity-0">
-        Built by
-      </span>{" "}
+      Built by{" "}
       <a
         href={site.author.url}
         rel="author"
