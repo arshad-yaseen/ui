@@ -1,4 +1,3 @@
-import type { RefObject } from "react";
 import { FIELDS, type FieldName, type Option } from "@/components/home/dashboard/issues";
 import { OptionVisual } from "@/components/home/dashboard/option-visual";
 import { Button, buttonVariants } from "@arshad/ui/components/button";
@@ -12,10 +11,9 @@ type SelectionBarProps = {
   count: number;
   onFieldChange: (field: FieldName, option: Option) => void;
   onClear: () => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
-export function SelectionBar({ count, onFieldChange, onClear, popupContainer }: SelectionBarProps) {
+export function SelectionBar({ count, onFieldChange, onClear }: SelectionBarProps) {
   return (
     <div
       role="group"
@@ -35,7 +33,7 @@ export function SelectionBar({ count, onFieldChange, onClear, popupContainer }: 
             <Icon name={FIELDS[name].icon} />
             {FIELDS[name].label}
           </Menu.Trigger>
-          <Menu.Portal container={popupContainer}>
+          <Menu.Portal>
             <Menu.Positioner side="top">
               <Menu.Popup>
                 {FIELDS[name].options.map((option) => (

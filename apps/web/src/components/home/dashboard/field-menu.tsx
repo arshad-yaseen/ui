@@ -1,4 +1,3 @@
-import type { RefObject } from "react";
 import { FIELDS, type FieldName, type Option } from "@/components/home/dashboard/issues";
 import { OptionVisual } from "@/components/home/dashboard/option-visual";
 import { Menu } from "@arshad/ui/components/menu";
@@ -8,17 +7,10 @@ type FieldMenuProps = {
   field: FieldName;
   value: Option;
   onValueChange: (value: Option) => void;
-  popupContainer: RefObject<HTMLElement | null>;
   className?: string;
 };
 
-export function FieldMenu({
-  field,
-  value,
-  onValueChange,
-  popupContainer,
-  className,
-}: FieldMenuProps) {
+export function FieldMenu({ field, value, onValueChange, className }: FieldMenuProps) {
   const { label, options } = FIELDS[field];
 
   return (
@@ -34,7 +26,7 @@ export function FieldMenu({
       >
         <OptionVisual option={value} />
       </Menu.Trigger>
-      <Menu.Portal container={popupContainer}>
+      <Menu.Portal>
         <Menu.Positioner>
           <Menu.Popup>
             <Menu.RadioGroup value={value} onValueChange={onValueChange}>

@@ -1,4 +1,3 @@
-import type { RefObject } from "react";
 import { FIELD_NAMES, FIELDS, type FieldName } from "@/components/home/dashboard/issues";
 import { buttonVariants } from "@arshad/ui/components/button";
 import { Icon } from "@arshad/ui/components/icon";
@@ -9,7 +8,6 @@ type DisplayMenuProps = {
   onGroupingChange: (grouping: FieldName) => void;
   isDoneShown: boolean;
   onDoneShownChange: (isDoneShown: boolean) => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
 export function DisplayMenu({
@@ -17,7 +15,6 @@ export function DisplayMenu({
   onGroupingChange,
   isDoneShown,
   onDoneShownChange,
-  popupContainer,
 }: DisplayMenuProps) {
   return (
     <Menu.Root>
@@ -25,7 +22,7 @@ export function DisplayMenu({
         <Icon name="Sliders" />
         <span className="max-sm:sr-only">Display</span>
       </Menu.Trigger>
-      <Menu.Portal container={popupContainer}>
+      <Menu.Portal>
         <Menu.Positioner align="end">
           <Menu.Popup className="min-w-48">
             <Menu.RadioGroup value={grouping} onValueChange={onGroupingChange}>

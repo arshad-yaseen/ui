@@ -1,4 +1,3 @@
-import type { RefObject } from "react";
 import { lara } from "@/components/home/dashboard/issues";
 import { OptionVisual } from "@/components/home/dashboard/option-visual";
 import { buttonVariants } from "@arshad/ui/components/button";
@@ -21,10 +20,9 @@ const themes: ThemeOption[] = [
 
 type AccountMenuProps = {
   onReset: () => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
-export function AccountMenu({ onReset, popupContainer }: AccountMenuProps) {
+export function AccountMenu({ onReset }: AccountMenuProps) {
   const { theme, setTheme } = useTheme();
 
   return (
@@ -39,7 +37,7 @@ export function AccountMenu({ onReset, popupContainer }: AccountMenuProps) {
         <span className="min-w-0 flex-1 truncate text-start">{lara.name}</span>
         <Icon name="ChevronUpDown" />
       </Menu.Trigger>
-      <Menu.Portal container={popupContainer}>
+      <Menu.Portal>
         <Menu.Positioner side="top">
           <Menu.Popup className="min-w-(--anchor-width)">
             <Menu.SubmenuRoot>

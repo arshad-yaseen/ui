@@ -27,11 +27,7 @@ import { Button } from "@arshad/ui/components/button";
 import { Icon } from "@arshad/ui/components/icon";
 import { cn } from "@arshad/ui/lib/cn";
 
-type DashboardProps = {
-  className?: string;
-};
-
-export function Dashboard({ className }: DashboardProps) {
+export function Dashboard() {
   const [issues, setIssues] = useState(initialIssues);
   const [view, setView] = useState(allIssues);
   const [filters, setFilters] = useState<Option[]>([]);
@@ -40,7 +36,6 @@ export function Dashboard({ className }: DashboardProps) {
   const [draft, setDraft] = useState<Draft>(() => createDraft(allIssues));
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
-  const popupContainer = useRef<HTMLDivElement>(null);
   const list = useRef<HTMLDivElement>(null);
 
   const shown = issues.filter(
@@ -111,46 +106,30 @@ export function Dashboard({ className }: DashboardProps) {
   }
 
   return (
-    <div
-      ref={popupContainer}
-      className={cn(
-        "[--card-radius:calc(--spacing(8)*var(--corners))] [--sheet-radius:calc(--spacing(10)*var(--corners))]",
-        className,
-      )}
-    >
+    <>
       <div className="flex bg-neutral-200/50 text-sm md:h-191 md:p-2 dark:bg-white/4">
         <Sidebar
           view={view}
           onViewChange={setView}
-          account={<AccountMenu onReset={handleReset} popupContainer={popupContainer} />}
+          account={<AccountMenu onReset={handleReset} />}
         />
         <div
           className={cn(
             "relative isolate flex min-w-0 flex-1 flex-col overflow-clip bg-background",
-            "md:rounded-(--sheet-radius) md:shadow-control md:ring md:ring-black/8 dark:md:shadow-none dark:md:ring-white/8",
+            "md:rounded-xl md:shadow-control md:ring md:ring-black/8 dark:md:shadow-none dark:md:ring-white/8",
           )}
         >
           <div className="flex h-13 shrink-0 items-center gap-1 px-4 md:pe-3 pointer-coarse:gap-5.5">
             <h2 className="me-auto min-w-0 font-medium">
               <span className="max-md:hidden">{view.name}</span>
-              <ViewMenu
-                value={view}
-                onValueChange={setView}
-                popupContainer={popupContainer}
-                className="md:hidden"
-              />
+              <ViewMenu value={view} onValueChange={setView} className="md:hidden" />
             </h2>
-            <FilterMenu
-              value={filters}
-              onValueChange={setFilters}
-              popupContainer={popupContainer}
-            />
+            <FilterMenu value={filters} onValueChange={setFilters} />
             <DisplayMenu
               grouping={grouping}
               onGroupingChange={setGrouping}
               isDoneShown={isDoneShown}
               onDoneShownChange={setIsDoneShown}
-              popupContainer={popupContainer}
             />
             <Button
               size="sm"
@@ -185,7 +164,6 @@ export function Dashboard({ className }: DashboardProps) {
                     onIssueChange={handleIssueChange}
                     onEdit={handleEdit}
                     onDuplicate={handleDuplicate}
-                    popupContainer={popupContainer}
                   />
                 ))}
               </Group>
@@ -211,7 +189,6 @@ export function Dashboard({ className }: DashboardProps) {
               count={selected.length}
               onFieldChange={handleSelectionFieldChange}
               onClear={handleSelectionClear}
-              popupContainer={popupContainer}
             />
           )}
         </div>
@@ -221,8 +198,7 @@ export function Dashboard({ className }: DashboardProps) {
         isOpen={isDialogOpen}
         onOpenChange={setIsDialogOpen}
         onSave={handleSave}
-        popupContainer={popupContainer}
       />
-    </div>
+    </>
   );
 }

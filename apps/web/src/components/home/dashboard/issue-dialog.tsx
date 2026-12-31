@@ -1,4 +1,4 @@
-import { useState, type RefObject } from "react";
+import { useState } from "react";
 import {
   FIELD_NAMES,
   FIELDS,
@@ -20,16 +20,9 @@ type IssueDialogProps = {
   isOpen: boolean;
   onOpenChange: (isOpen: boolean) => void;
   onSave: (draft: Draft) => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
-export function IssueDialog({
-  draft,
-  isOpen,
-  onOpenChange,
-  onSave,
-  popupContainer,
-}: IssueDialogProps) {
+export function IssueDialog({ draft, isOpen, onOpenChange, onSave }: IssueDialogProps) {
   const [isRepeating, setIsRepeating] = useState(false);
   const [round, setRound] = useState(0);
 
@@ -45,10 +38,10 @@ export function IssueDialog({
 
   return (
     <Dialog.Root open={isOpen} onOpenChange={onOpenChange}>
-      <Dialog.Portal container={popupContainer}>
+      <Dialog.Portal>
         <Dialog.Backdrop />
         <Dialog.Viewport>
-          <Dialog.Popup className="rounded-(--card-radius)">
+          <Dialog.Popup>
             <IssueForm
               key={round}
               draft={draft}

@@ -1,4 +1,3 @@
-import type { RefObject } from "react";
 import { FieldMenu } from "@/components/home/dashboard/field-menu";
 import { done, FIELDS, type Issue } from "@/components/home/dashboard/issues";
 import { OptionVisual } from "@/components/home/dashboard/option-visual";
@@ -15,7 +14,6 @@ type RowProps = {
   onIssueChange: (issue: Issue) => void;
   onEdit: (issue: Issue) => void;
   onDuplicate: (issue: Issue) => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
 export function Row({
@@ -25,7 +23,6 @@ export function Row({
   onIssueChange,
   onEdit,
   onDuplicate,
-  popupContainer,
 }: RowProps) {
   const { id, title, status, priority, assignee, project, due } = issue;
 
@@ -46,7 +43,6 @@ export function Row({
         field="status"
         value={status}
         onValueChange={(next) => onIssueChange({ ...issue, status: next })}
-        popupContainer={popupContainer}
         className="-ms-1"
       />
       <button
@@ -68,14 +64,12 @@ export function Row({
         field="priority"
         value={priority}
         onValueChange={(next) => onIssueChange({ ...issue, priority: next })}
-        popupContainer={popupContainer}
         className="max-md:hidden"
       />
       <FieldMenu
         field="assignee"
         value={assignee}
         onValueChange={(next) => onIssueChange({ ...issue, assignee: next })}
-        popupContainer={popupContainer}
       />
       <div className="relative flex h-6 w-13 shrink-0 items-center justify-end pointer-coarse:w-6">
         <span
@@ -97,7 +91,7 @@ export function Row({
           >
             <Icon name="Ellipsis" />
           </Menu.Trigger>
-          <Menu.Portal container={popupContainer}>
+          <Menu.Portal>
             <Menu.Positioner align="end">
               <Menu.Popup>
                 <Menu.Item onClick={() => onEdit(issue)}>

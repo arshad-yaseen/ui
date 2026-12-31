@@ -1,12 +1,6 @@
-"use client";
-
 import type { Route } from "next";
 import Link from "next/link";
-import { useRef, useState, type CSSProperties } from "react";
 import { Dashboard } from "@/components/home/dashboard";
-import { ACCENTS, Accent, type AccentName } from "@/components/home/hero/accent";
-import { Corners } from "@/components/home/hero/corners";
-import { Lights } from "@/components/home/hero/lights";
 import { site } from "@/lib/site";
 import { buttonVariants } from "@arshad/ui/components/button";
 import { cn } from "@arshad/ui/lib/cn";
@@ -22,27 +16,9 @@ const LINE = cn(
   "motion-safe:transition-[scale,opacity]! motion-safe:duration-1000",
 );
 
-const RADII =
-  "[--radius-md:calc(--spacing(4)*var(--corners))] [--radius-sm:calc(--spacing(2.5)*var(--corners))] [--radius-xs:calc(--spacing(0.75)*var(--corners))]";
-
-const DEFAULT_CORNERS = 35;
-
 export function Hero() {
-  const [accent, setAccent] = useState<AccentName>("blue");
-  const [corners, setCorners] = useState(DEFAULT_CORNERS);
-  const popupContainer = useRef<HTMLDivElement>(null);
-
-  const style = { "--corners": corners / 100 } as CSSProperties;
-
   return (
-    <section
-      style={style}
-      className={cn(
-        "pt-14 pb-20 [--window-width:--spacing(344)] sm:pt-20",
-        "[--ring:var(--color-accent-500)]",
-        ACCENTS[accent].className,
-      )}
-    >
+    <section className="pt-14 pb-20 [--window-width:--spacing(344)] sm:pt-20">
       <div
         aria-hidden
         className={cn(
@@ -53,30 +29,15 @@ export function Hero() {
         )}
       />
 
-      <div
-        ref={popupContainer}
+      <h1
         className={cn(
           "mx-auto max-w-(--layout-width)",
-          "[--spacing:0.25rem] sm:[--spacing:0.375rem]",
-          "[--text-base:--spacing(3.75)] [--text-sm:--spacing(3.75)]",
-          RADII,
+          "font-serif text-4xl/12 font-medium tracking-tight text-balance sm:text-5xl/16",
+          ENTER,
         )}
       >
-        <div
-          className={cn("font-serif text-4xl/12 font-medium tracking-tight sm:text-5xl/12", ENTER)}
-        >
-          <h1 className="inline">Build consistent interfaces</h1> in{" "}
-          <span className="whitespace-nowrap">
-            <Accent value={accent} onValueChange={setAccent} popupContainer={popupContainer} />
-            {"\u200a,"}
-          </span>{" "}
-          with <Corners value={corners} onValueChange={setCorners} /> corners and the{" "}
-          <span className="whitespace-nowrap">
-            lights <Lights />
-            {"\u200a."}
-          </span>
-        </div>
-      </div>
+        Build consistent interfaces
+      </h1>
 
       <div
         className={cn(
@@ -106,7 +67,7 @@ export function Hero() {
             "motion-safe:delay-900 starting:translate-y-0",
           )}
         >
-          <Dashboard className={RADII} />
+          <Dashboard />
         </div>
       </div>
     </section>

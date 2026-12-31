@@ -1,4 +1,4 @@
-import { useState, type RefObject } from "react";
+import { useState } from "react";
 import { FIELD_NAMES, FIELDS, type Option } from "@/components/home/dashboard/issues";
 import { OptionVisual } from "@/components/home/dashboard/option-visual";
 import { buttonVariants } from "@arshad/ui/components/button";
@@ -8,10 +8,9 @@ import { Menu } from "@arshad/ui/components/menu";
 type FilterMenuProps = {
   value: Option[];
   onValueChange: (value: Option[]) => void;
-  popupContainer: RefObject<HTMLElement | null>;
 };
 
-export function FilterMenu({ value, onValueChange, popupContainer }: FilterMenuProps) {
+export function FilterMenu({ value, onValueChange }: FilterMenuProps) {
   const [query, setQuery] = useState("");
 
   function renderOptions(options: Option[]) {
@@ -42,7 +41,7 @@ export function FilterMenu({ value, onValueChange, popupContainer }: FilterMenuP
             </span>
           )}
         </Menu.Trigger>
-        <Menu.Portal container={popupContainer}>
+        <Menu.Portal>
           <Menu.Positioner align="end">
             <Menu.Popup>
               <Menu.Input aria-label="Filter by" placeholder="Filter by…" className="w-52" />

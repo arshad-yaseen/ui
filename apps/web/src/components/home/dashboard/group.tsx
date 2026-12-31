@@ -19,7 +19,7 @@ export function Group({ option, issues, selectedIds, onSelectedChange, children 
     <section
       aria-label={option.name}
       className={cn(
-        "rounded-(--card-radius) bg-neutral-200/50 p-(--card-inset) dark:bg-white/4 forced-colors:border",
+        "rounded-[calc(var(--radius-md)+var(--card-inset))] bg-neutral-200/50 p-(--card-inset) dark:bg-white/4 forced-colors:border",
         "[--card-gutter:--spacing(3)] [--card-inset:--spacing(1)]",
       )}
     >
@@ -36,7 +36,7 @@ export function Group({ option, issues, selectedIds, onSelectedChange, children 
       </div>
       <ul
         className={cn(
-          "overflow-clip rounded-[max(0px,calc(var(--card-radius)-var(--card-inset)))]",
+          "overflow-clip rounded-md",
           "bg-white shadow-control ring ring-black/8 dark:bg-neutral-900 dark:shadow-none dark:ring-white/8",
         )}
       >
