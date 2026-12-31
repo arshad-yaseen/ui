@@ -11,7 +11,7 @@ export function OptionVisual({ option }: OptionVisualProps) {
   if ("image" in option) {
     return (
       <Avatar.Root aria-hidden className="size-5">
-        <Avatar.Image src={option.image} alt="" />
+        <Avatar.Image keepMounted src={option.image} alt="" />
       </Avatar.Root>
     );
   }
